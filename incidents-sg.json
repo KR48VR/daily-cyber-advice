@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-30",
+  "note": "Curated log of publicly reported 2026 Singapore incidents that could be checked against at least two sources. It is not a complete census. Figures are taken from the organisation, a regulator, CNA or The Straits Times. Where a number was not published, the scale says so.",
+  "incidents": [
+    {
+      "id": "sg-2026-pools",
+      "organisation": "Singapore Pools",
+      "whatHappened": "Singapore Pools said it identified unauthorised access on 26 December 2026 in the Customer Onboarding Module used to verify identities when customers open or reactivate accounts. The module is separate from betting systems. Customers who verified with Singpass were not affected.",
+      "dateDisclosed": "2026-12-29",
+      "dateDetected": "2026-12-26",
+      "scale": "About 494,000 individuals, plus about 500 supporting documents",
+      "dataTypes": [
+        "Names",
+        "Identification numbers",
+        "Residential addresses",
+        "Dates of birth",
+        "Nationalities",
+        "About 500 supporting documents"
+      ],
+      "status": "Threat contained at 11.45pm on 26 December, Singapore Pools said. Betting accounts, passwords and balances were reported unaffected. Investigations ongoing.",
+      "sources": [
+        {
+          "title": "Singapore Pools statement",
+          "url": "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx"
+        },
+        {
+          "title": "CNA, 29 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+        },
+        {
+          "title": "The Straits Times, 29 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/singapore-pools-becomes-latest-victim-of-data-breach-almost-500k-customers-data-compromised"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-endowus",
+      "organisation": "Endowus",
+      "whatHappened": "Endowus said an unauthorised party used the access of Nightfall, a third-party security vendor, to download files from Endowus internal document storage on 24 December 2026. Endowus said the files were separate from the app and website, and that it found no sign of unauthorised access to client accounts, investments or cash.",
+      "dateDisclosed": "2026-12-29",
+      "dateDetected": "2026-12-24",
+      "scale": "Number of affected clients not stated in the notices reviewed",
+      "dataTypes": [
+        "Names",
+        "Email addresses",
+        "Broker account numbers",
+        "Amounts invested or deposited",
+        "Funding sources",
+        "Residency status",
+        "Account status"
+      ],
+      "status": "Nightfall disabled the access key on 24 December. Endowus revoked other Nightfall access and notified MAS and the PDPC. No PDPC decision published.",
+      "sources": [
+        {
+          "title": "Endowus notice",
+          "url": "https://endowus.com/important-notices/cybersecurity-incident-at-nightfall-a-third-party-vendor"
+        },
+        {
+          "title": "CNA, 29 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+        },
+        {
+          "title": "The Straits Times, 29 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/endowus-hit-by-data-breach-after-security-incident-involving-third-party-vendor"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-ihh",
+      "organisation": "IHH Healthcare",
+      "whatHappened": "IHH Healthcare said a security review found unauthorised access to some websites belonging to the group. The access involved some information submitted through website contact and feedback forms, and publicly available corporate and doctor information. IHH said the websites of its four Singapore hospitals were restricted as a precaution and had not been breached.",
+      "dateDisclosed": "2026-12-29",
+      "dateDetected": null,
+      "scale": "Number of affected individuals not disclosed",
+      "dataTypes": [
+        "Information submitted through contact and feedback forms",
+        "Publicly available corporate information",
+        "Doctor information"
+      ],
+      "status": "Authorities and potentially affected individuals notified, IHH said. Clinical operations continued. Investigations ongoing.",
+      "sources": [
+        {
+          "title": "CNA, 29 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831"
+        },
+        {
+          "title": "The Straits Times, 29 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/health/gleneagles-mount-elizabeth-and-parkway-east-hospital-sites-down-after-cyber-breach-discovered"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-alvernia",
+      "organisation": "Mount Alvernia Hospital",
+      "whatHappened": "The hospital said unauthorised access to an online services portal may have exposed patient personal information. It became aware of the incident on 24 December 2026 and first spoke publicly on 26 December.",
+      "dateDisclosed": "2026-12-26",
+      "dateDetected": "2026-12-24",
+      "scale": "About 12,300 patient records",
+      "dataTypes": [
+        "Names",
+        "Phone numbers",
+        "Encrypted NRIC numbers",
+        "Dates of birth"
+      ],
+      "status": "Hospital said there was no evidence medical records or financial information were accessed. PDPC, police, CSA and MOH notified. Forensic investigation ongoing. No PDPC decision published.",
+      "sources": [
+        {
+          "title": "Mount Alvernia Hospital news",
+          "url": "https://mtalvernia.sg/news/"
+        },
+        {
+          "title": "CNA, 28 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411"
+        },
+        {
+          "title": "The Straits Times, 28 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/more-than-12000-patient-records-accessed-in-mount-alvernia-hospital-it-security-incident"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-maybank",
+      "organisation": "Maybank Singapore",
+      "whatHappened": "Maybank Singapore said a cybersecurity incident affected its Maybank2u SG web banking platform. It detected unusual activity on 24 December 2026 and restricted web banking access from 25 December. Mobile banking, cards and ATMs remained available.",
+      "dateDisclosed": "2026-12-27",
+      "dateDetected": "2026-12-24",
+      "scale": "About 1,160 customers affected by unauthorised activities; 138 customers had unauthorised fund transfers totalling S$227,000",
+      "dataTypes": [
+        "Account activity",
+        "Unauthorised fund transfers"
+      ],
+      "status": "Bank said it would reimburse unauthorised transfers from this incident. Investigations ongoing with MAS, CSA and the police. Web banking remained restricted in the 27 December notice.",
+      "sources": [
+        {
+          "title": "Maybank Singapore notice, 27 Dec 2026",
+          "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+        },
+        {
+          "title": "CNA, 27 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+        },
+        {
+          "title": "The Straits Times, 27 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-nhg",
+      "organisation": "NHG Health",
+      "whatHappened": "NHG Health and Synapxe said NHG Health’s customer relationship management system was accessed without authorisation on three occasions in August and September 2026. The incident was detected on 22 December. A 30 December update said about 246,000 of those affected also had Healthier SG information accessed. Medical records were held in separate systems and were not accessed, the organisations said.",
+      "dateDisclosed": "2026-12-24",
+      "dateDetected": "2026-12-22",
+      "scale": "About 1.1 million people; about 246,000 of them also had Healthier SG information accessed",
+      "dataTypes": [
+        "Names",
+        "Contact details",
+        "NRIC numbers",
+        "Age",
+        "Administrative codes for chronic diseases",
+        "Healthier SG screening results, health goals and vaccination information for about 246,000 people"
+      ],
+      "status": "Affected account disabled and customer experience surveys taken offline. Reported to CSA and PDPC; police report lodged. Investigations ongoing. No PDPC decision published.",
+      "sources": [
+        {
+          "title": "NHG Health statement, 24 Dec 2026",
+          "url": "https://www.nhghealth.com.sg/news/Cybersecurity-Incident-Involving-Customer-Relationship-Management-System"
+        },
+        {
+          "title": "NHG Health update, 30 Dec 2026",
+          "url": "https://www.nhghealth.com.sg/news/update-cybersecurity-incident-involving-customer-relationship-management-system"
+        },
+        {
+          "title": "CNA, 24 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
+        },
+        {
+          "title": "CNA update, 30 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701"
+        },
+        {
+          "title": "The Straits Times, 24 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/personal-info-of-1-1m-people-accessed-in-cyberbreach-of-nhg-healths-customer-management-system"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-nctal",
+      "organisation": "Cyber Security Agency of Singapore",
+      "whatHappened": "CSA raised the National Cyber Threat Alert Level to a heightened state of alert. The Straits Times reported that CSA said the level was raised on 21 December 2026 as a precaution, given the evolving threat landscape and a recent surge in reported cyber incidents. The Commissioner of Cybersecurity issued an open letter on 23 December asking organisations to lock down, find weaknesses, fix them fast, and be ready.",
+      "dateDisclosed": "2026-12-23",
+      "dateDetected": "2026-12-21",
+      "scale": "National alert level; not a count of affected people",
+      "dataTypes": [
+        "Not a data breach"
+      ],
+      "status": "Heightened state of alert. CSA said it could not reveal more detail on the alert levels for operational security reasons.",
+      "sources": [
+        {
+          "title": "CSA open letter, 23 Dec 2026",
+          "url": "https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/"
+        },
+        {
+          "title": "CNA, 23 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+        },
+        {
+          "title": "The Straits Times, 23 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/csa-tells-singapore-leaders-to-shore-up-cyberdefences-now-as-it-raises-alert-threat-level"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-ikea",
+      "organisation": "IKEA Singapore",
+      "whatHappened": "IKEA Singapore said it was notified on 14 December 2026 of a data breach at Yotpo, the provider that manages product reviews on its website and app. An unauthorised party downloaded some customer data. IKEA said payment details and passwords were not affected.",
+      "dateDisclosed": "2026-12-20",
+      "dateDetected": "2026-12-14",
+      "scale": "Number of affected customers not disclosed",
+      "dataTypes": [
+        "First names and last-name initials",
+        "Email addresses",
+        "Country",
+        "Reviews and ratings",
+        "IKEA order numbers and dates"
+      ],
+      "status": "IKEA said the breach was contained, authorities were notified, and affected customers were being contacted. CSA and PDPC said they were aware.",
+      "sources": [
+        {
+          "title": "CNA, 20 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826"
+        },
+        {
+          "title": "The Straits Times, 20 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/ikea-customer-info-exposed-after-data-breach-at-third-party-vendor-yotpo"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-myrepublic",
+      "organisation": "MyRepublic",
+      "whatHappened": "MyRepublic said it identified unauthorised access to a third-party customer support system on 14 December 2026 and contained it the same day. A later reply said some broadband-only customers were also affected, after an earlier statement had said they were not.",
+      "dateDisclosed": "2026-12-18",
+      "dateDetected": "2026-12-14",
+      "scale": "More than 18,000 mobile customers, and later 18,450 broadband-only customers, as reported by The Straits Times",
+      "dataTypes": [
+        "Names",
+        "NRIC/FIN numbers for mobile customers and four broadband-only customers",
+        "Phone numbers",
+        "Email addresses",
+        "Uploaded documents for fewer than 20 customers"
+      ],
+      "status": "Contained the same day, MyRepublic said. PDPC investigating. CSA provided remediation advice.",
+      "sources": [
+        {
+          "title": "The Straits Times, 19 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/personal-info-of-some-myrepublic-customers-accessed-in-security-breach"
+        },
+        {
+          "title": "AsiaOne, 18 Dec 2026",
+          "url": "https://www.asiaone.com/singapore/myrepublic-security-data-breach"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-seedly",
+      "organisation": "Seedly",
+      "whatHappened": "Seedly said it discovered unauthorised access to user data on 15 December 2026 and contained it the same day. Some financial information from a discontinued expense-tracking feature may also have been accessed.",
+      "dateDisclosed": "2026-12-18",
+      "dateDetected": "2026-12-15",
+      "scale": "Number of affected users not stated",
+      "dataTypes": [
+        "Names",
+        "Email addresses",
+        "Phone numbers",
+        "Account name, type, balance and currency",
+        "Transaction records",
+        "Account numbers, masked card numbers, card expiry dates and account holder names"
+      ],
+      "status": "Contained on 15 December, Seedly said. PDPC notified. CSA sent remediation advice. No PDPC decision published.",
+      "sources": [
+        {
+          "title": "The Straits Times, 19 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/seedly-hit-by-data-breach-some-users-financial-account-details-personal-information-exposed"
+        },
+        {
+          "title": "CNA video report, 19 Dec 2026",
+          "url": "https://www.channelnewsasia.com/watch/cybersecurity-breaches-4-more-companies-affected-personal-data-accessed-6727206"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-chan",
+      "organisation": "Chan Brothers Travel and Chan’s World Holidays",
+      "whatHappened": "Chan Brothers Group said a server operated by a third-party provider supporting booking systems was accessed without authorisation. The incident was discovered on 10 December 2026. About 95 per cent of affected customers held Singapore passports.",
+      "dateDisclosed": "2026-12-16",
+      "dateDetected": "2026-12-10",
+      "scale": "About 80,000 customers",
+      "dataTypes": [
+        "Passport details",
+        "Email addresses",
+        "Contact numbers"
+      ],
+      "status": "Contained, the group said. PDPC investigating. CSA reached out with mitigation advice. No credit card or bank details involved, the group said.",
+      "sources": [
+        {
+          "title": "CNA, 16 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566"
+        },
+        {
+          "title": "The Straits Times, 16 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/chan-brothers-hit-by-data-breach-pdpc-probing-incident-which-potentially-exposed-customers-details"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-parkingsg",
+      "organisation": "Parking.sg / Open Government Products",
+      "whatHappened": "An unauthorised party accessed an internal Parking.sg admin portal on 12 December 2026 and retrieved parking session records. Open Government Products said a unused passwordless login method allowed anyone to sign up, and some read-only API routes checked only that a token was valid.",
+      "dateDisclosed": "2026-12-15",
+      "dateDetected": "2026-12-12",
+      "scale": "47,820 parking session records belonging to 38,679 vehicle numbers",
+      "dataTypes": [
+        "Vehicle licence plate numbers",
+        "Parking locations and times",
+        "Amounts paid"
+      ],
+      "status": "Access blocked the same evening. Admin portal taken offline for review. Names, NRIC numbers and payment credentials were not accessed, OGP said.",
+      "sources": [
+        {
+          "title": "Parking.sg incident note",
+          "url": "https://ask.gov.sg/parkingsg/questions/f5xntzbeejaqqt7oajqgqltm"
+        },
+        {
+          "title": "Open Government Products write-up",
+          "url": "https://opengovsg.substack.com/p/parkingsg-security-incident-how-did"
+        },
+        {
+          "title": "CNA, 15 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/open-government-products-parkingsg-data-breach-6718121"
+        },
+        {
+          "title": "The Straits Times",
+          "url": "https://www.straitstimes.com/singapore/over-47800-parking-sg-session-records-accessed-in-data-breach-personal-payment-details-safe"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-changi",
+      "organisation": "Changi Airport Group",
+      "whatHappened": "Changi Airport Group said it detected unauthorised access on 6 December 2026 to a cloud environment hosting support systems. Personal data tied to flight bookings, including passport information, was exfiltrated. A 15 December update said the extracted data was tied to flights completed before 1 August 2026 and did not contain image files.",
+      "dateDisclosed": "2026-12-10",
+      "dateDetected": "2026-12-06",
+      "scale": "About 1.7 million passengers",
+      "dataTypes": [
+        "Flight-booking personal data",
+        "Passport information"
+      ],
+      "status": "Affected systems isolated. No critical airport systems affected, CAG said. Working with CSA, PDPC and CAAS. Police report made. Investigations ongoing.",
+      "sources": [
+        {
+          "title": "Changi Airport Group statement",
+          "url": "https://www.changiairport.com/en/corporate/our-media-hub/newsroom/2026/cybersecurity-incident.html"
+        },
+        {
+          "title": "CNA, 10 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/changi-airport-cybersecurity-data-passport-6688226"
+        },
+        {
+          "title": "The Straits Times, 15 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/changi-airport-group-data-breach-stolen-data-tied-to-flights-completed-before-aug-1-2026"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-atlas",
+      "organisation": "Atlas Kitchen",
+      "whatHappened": "Atlas Kitchen said an unauthorised party used obtained access credentials to retrieve diner order records from 74 merchant accounts on 27 and 28 November 2026. The company later said scam messages showed the data had been misused.",
+      "dateDisclosed": "2026-12-09",
+      "dateDetected": "2026-11-27",
+      "scale": "About 340,000 diners",
+      "dataTypes": [
+        "Names",
+        "Email addresses",
+        "Mobile numbers",
+        "Order details",
+        "Payment method labels such as card brands"
+      ],
+      "status": "Access tokens revoked. PDPC notified. Card numbers, bank details and passwords were not in the records, Atlas said.",
+      "sources": [
+        {
+          "title": "CNA, 9 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/atlas-kitchen-cyberattack-data-compromised-khao-jett-barbecue-epikebabs-6642301"
+        },
+        {
+          "title": "CNA, 10 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/atlas-kitchen-cybersecurity-breach-data-6694886"
+        },
+        {
+          "title": "The Straits Times, 10 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/atlas-kitchens-november-cyberattack-exposed-data-of-340000-diners"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-zero1",
+      "organisation": "Zero1",
+      "whatHappened": "Zero1 said it detected a data security incident on 25 November 2026 affecting customers’ personal information. Its website and app were disrupted for more than a week.",
+      "dateDisclosed": "2026-12-04",
+      "dateDetected": "2026-11-25",
+      "scale": "Number of affected customers not stated",
+      "dataTypes": [
+        "Names",
+        "NRIC or FIN numbers",
+        "Dates of birth",
+        "Mobile numbers",
+        "Email addresses",
+        "Residential addresses"
+      ],
+      "status": "Contained, Zero1 said. Payment card details, banking information and passwords were not compromised. PDPC investigating.",
+      "sources": [
+        {
+          "title": "CNA, 4 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/zero1-cybersecurity-incident-customer-data-affected-6604231"
+        },
+        {
+          "title": "The Straits Times, 4 Dec 2026",
+          "url": "https://www.straitstimes.com/tech/zero1-restores-website-app-after-more-than-a-week-of-disruption-reports-data-incident"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-uobkh",
+      "organisation": "UOB Kay Hian",
+      "whatHappened": "UOB Kay Hian said that on 30 November 2026 an unauthorised party accessed systems supporting some account-opening and e-statement services, and that personal information was exfiltrated. On 22 December it raised the estimate of people potentially affected.",
+      "dateDisclosed": "2026-12-03",
+      "dateDetected": "2026-11-30",
+      "scale": "About 95,000 individuals potentially affected, revised from about 85,000",
+      "dataTypes": [
+        "Names",
+        "NRIC/FIN or passport numbers",
+        "Email addresses",
+        "Contact details",
+        "Dates of birth",
+        "Trading account numbers",
+        "Account-opening details",
+        "Holdings and transaction information"
+      ],
+      "status": "Preliminary investigations concluded, UOBKH said on 22 December. No evidence login IDs, passwords or OTPs were compromised, and no evidence of unauthorised trading. MAS, PDPC and police notified.",
+      "sources": [
+        {
+          "title": "UOB Kay Hian notice",
+          "url": "https://uobkh.com.sg/en/3dec-cybersecurity"
+        },
+        {
+          "title": "The Straits Times, 22 Dec 2026",
+          "url": "https://www.straitstimes.com/business/uob-kay-hian-says-around-10000-more-clients-affected-in-nov-30-data-breach"
+        },
+        {
+          "title": "The Business Times, 22 Dec 2026",
+          "url": "https://www.businesstimes.com.sg/companies-markets/uob-kay-hian-says-around-10000-more-clients-affected-nov-30-data-breach"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-azalea",
+      "organisation": "Azalea Investment Management",
+      "whatHappened": "Azalea said that on 26 November 2026 it became aware of unauthorised access to its systems. Personal information held for business operations was accessed. Fund investments and bond holdings were not affected, it said.",
+      "dateDisclosed": "2026-12-01",
+      "dateDetected": "2026-11-26",
+      "scale": "About 87,000 investors and bondholders",
+      "dataTypes": [
+        "Names",
+        "Email addresses",
+        "Contact numbers",
+        "Addresses",
+        "NRIC numbers",
+        "Passport numbers",
+        "Nationality"
+      ],
+      "status": "Contained, Azalea said. Retail bondholders began receiving notices from 7 December, with complimentary identity monitoring offered. MAS, PDPC and police notified. Investigation ongoing.",
+      "sources": [
+        {
+          "title": "Azalea incident update",
+          "url": "https://www.azalea.com.sg/incidentupdate"
+        },
+        {
+          "title": "The Straits Times, 3 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/azalea-investment-management-hit-by-cybersecurity-incident-about-87000-users-data-affected"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-sia",
+      "organisation": "Singapore Airlines",
+      "whatHappened": "Singapore Airlines said about 46,000 booking records were accessed through unauthorised third-party access to data held on Amadeus, a reservation technology provider. SIA said its own IT systems were not breached.",
+      "dateDisclosed": "2026-11-03",
+      "dateDetected": null,
+      "scale": "About 46,000 booking records; about 620 of those may also have included extra contact and travel-document details",
+      "dataTypes": [
+        "Names",
+        "Booking reference numbers",
+        "Travel itineraries",
+        "Booking classes",
+        "For about 620 records: email addresses, phone numbers, travel document details and KrisFlyer numbers"
+      ],
+      "status": "Amadeus implemented containment measures, SIA said. Affected customers with upcoming travel were contacted to change booking references. PDPC and CSA said they were aware.",
+      "sources": [
+        {
+          "title": "CNA, 3 Nov 2026",
+          "url": "https://www.channelnewsasia.com/singapore/sia-singapore-airlines-amadeus-data-breach-booking-records-6517151"
+        },
+        {
+          "title": "The Straits Times, 3 Nov 2026",
+          "url": "https://www.straitstimes.com/singapore/46000-sia-booking-records-accessed-illegally-in-data-breach-affecting-software-provider-amadeus"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-courts",
+      "organisation": "Courts (Singapore) Pte Ltd",
+      "whatHappened": "PDPC published a decision on 26 October 2026 imposing a financial penalty of $178,000. The underlying incident was a September 2022 ransomware attack. PDPC found Courts failed to put in place reasonable security arrangements, including vulnerability scanning and patch management for internet-facing disaster-recovery servers.",
+      "dateDisclosed": "2026-10-26",
+      "dateDetected": "2022-09-21",
+      "scale": "Financial penalty of $178,000. The incident itself was in September 2022; the decision was published in 2026.",
+      "dataTypes": [
+        "Personal data of customers and employees, as stated by PDPC"
+      ],
+      "status": "PDPC decision published 26 October 2026. Financial penalty of $178,000.",
+      "sources": [
+        {
+          "title": "PDPC decision page",
+          "url": "https://www.pdpc.gov.sg/organisations/regulations-decisions/enforcement-decisions/breach-of-the-protection-obligation-by-courts-singapore-pte-ltd"
+        },
+        {
+          "title": "PDPC decision PDF",
+          "url": "https://www.pdpc.gov.sg/assets/212d471b-723f-4ba2-b7ce-ce0754e71b85.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-bch",
+      "organisation": "Bee Cheng Hiang Marketing Pte Ltd",
+      "whatHappened": "PDPC said Bee Cheng Hiang notified it on 27 April 2026 of a breach involving a marketing email sent on 25 April 2026. An employee used a generative AI tool to write a distribution script. A missing bracket put every recipient in a batch into the To field, so each address was visible to the others in that batch.",
+      "dateDisclosed": "2026-09-21",
+      "dateDetected": "2026-04-25",
+      "scale": "95,364 members",
+      "dataTypes": [
+        "Email addresses"
+      ],
+      "status": "Voluntary undertaking published 21 September 2026. PDPC said this was the first AI-related data breach it had handled of this kind. No evidence of further misuse, the undertaking said.",
+      "sources": [
+        {
+          "title": "PDPC voluntary undertaking",
+          "url": "https://www.pdpc.gov.sg/organisations/regulations-decisions/enforcement-decisions/voluntary-undertaking-by-bee-cheng-hiang-marketing-pte-ltd"
+        },
+        {
+          "title": "CNA, 30 Sep 2026",
+          "url": "https://www.channelnewsasia.com/singapore/bee-cheng-hiang-data-breach-ai-pdpc-emails-6421711"
+        },
+        {
+          "title": "The Straits Times, 30 Sep 2026",
+          "url": "https://www.straitstimes.com/tech/bad-ai-prompt-exposes-bee-cheng-hiang-customers-e-mail-addresses-in-first-case-of-ai-related-data"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-sla",
+      "organisation": "Singapore Land Authority",
+      "whatHappened": "SLA said IBM notified it of unauthorised access to an IBM-managed cloud development and testing environment. A dataset meant to hold mock and anonymised testing data contained real names, NRIC numbers and property addresses. SLA said live STARS and ELS systems were not compromised.",
+      "dateDisclosed": "2026-07-03",
+      "dateDetected": "2026-06-12",
+      "scale": "About 70,000 individuals",
+      "dataTypes": [
+        "Names",
+        "NRIC numbers",
+        "Property addresses, mostly not current residences"
+      ],
+      "status": "IBM revoked access to the affected environment. SLA notified affected people, lodged a police report and notified the PDPC. Investigations ongoing at the time of disclosure.",
+      "sources": [
+        {
+          "title": "SLA press release, 3 Jul 2026",
+          "url": "https://www.sla.gov.sg/news/press-release/security-incident-involving-an-ibm-managed-cloud-environment-/"
+        },
+        {
+          "title": "CNA, 3 Jul 2026",
+          "url": "https://www.channelnewsasia.com/singapore/ibm-sla-data-breach-70000-people-cybersecurity-6229876"
+        },
+        {
+          "title": "The Straits Times, 3 Jul 2026",
+          "url": "https://www.straitstimes.com/singapore/data-of-70000-people-compromised-after-cybersecurity-incident-involving-sla-vendor-and-its-cloud"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-unc3886",
+      "organisation": "Singtel, StarHub, M1 and SIMBA Telecom",
+      "whatHappened": "CSA and IMDA said on 9 February 2026 that UNC3886 had targeted all four major Singapore telcos. The campaign used a zero-day exploit in one instance and rootkits in another. Authorities said there was no evidence customer records were accessed or that telecommunications services were disrupted. Operation CYBER GUARDIAN was described as Singapore’s largest coordinated cyber incident response to date.",
+      "dateDisclosed": "2026-02-09",
+      "dateDetected": null,
+      "scale": "All four major telcos targeted; no customer-record count published because authorities said there was no evidence customer data was stolen",
+      "dataTypes": [
+        "A small amount of technical, primarily network-related data, CSA said"
+      ],
+      "status": "Access points closed and monitoring expanded, CSA said. No evidence of service disruption.",
+      "sources": [
+        {
+          "title": "CSA and IMDA press release, 9 Feb 2026",
+          "url": "https://www.csa.gov.sg/news-events/press-releases/largest-multi-agency-cyber-operation-mounted-to-counter-threat-posed-by-advanced-persistent-threat--apt--actor-unc3886-to-singapore-s-telecommunications-sector/"
+        },
+        {
+          "title": "CNA, 9 Feb 2026",
+          "url": "https://www.channelnewsasia.com/singapore/unc3886-cyberattack-targets-singapore-telcos-threat-contained-5916906"
+        }
+      ]
+    }
+  ]
+}

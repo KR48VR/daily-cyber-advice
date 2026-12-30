@@ -1,0 +1,135 @@
+{
+  "checkedOn": "2026-12-30",
+  "answer": "No single source is comprehensive. Counts differ widely because trackers define an incident differently and depend on public disclosure, and many incidents are never disclosed.",
+  "detail": "For Singapore personal-data breaches disclosed since 30 September 2026, CFCI’s breach-alert page was the most complete source checked on 30 December 2026: it listed 37 breaches and wrote each one up from the organisation’s own statement. It is not a full-year census, and it leaves out some cyber incidents that are not framed as personal-data breaches, including the Maybank Singapore transfer incident. For the world, StatusPages had the largest 2026 count checked here: 3,834 incidents logged for 2026, updated every 15 minutes. That count is a news-and-breach-list tally, not a verified census, and the same event can be filed more than once. Hackmageddon is slower and more selective: its homepage said November 2026 had 1,385 incidents, and its December 2026 timeline still showed 0 vetted incidents when checked on 30 December.",
+  "mostCompleteSingapore": "CFCI breach alerts, for publicly disclosed personal-data breaches affecting people in Singapore since 30 September 2026.",
+  "mostCompleteWorld": "StatusPages, by the size of its 2026 log, with the caveat that it relays published reports and does not verify them.",
+  "trackers": [
+    {
+      "name": "CFCI breach alerts",
+      "scope": "Singapore",
+      "url": "https://www.centreforcybersecurity.com/breach-alerts",
+      "covers": "Data breaches affecting people in Singapore, with what each organisation says was exposed and what to do next. On 30 December 2026 the page said it had been updated on 29 December 2026 and listed 37 breaches disclosed since 30 September 2026.",
+      "updates": "The page itself showed an update date of 29 December 2026.",
+      "method": "CFCI says the page is built from organisations’ own statements and the regulators. It is an independent training institute, not a government agency.",
+      "gaps": "Coverage on the page starts at 30 September 2026, so earlier 2026 cases such as the July SLA incident are outside that count. It is a breach list, not a log of every cyber incident. The Maybank Singapore incident, which involved unauthorised transfers, was not on the breach list when checked."
+    },
+    {
+      "name": "PDPC enforcement decisions",
+      "scope": "Singapore",
+      "url": "https://www.pdpc.gov.sg/organisations/regulations-decisions/enforcement-decisions",
+      "covers": "Concluded Commission decisions and voluntary undertakings under the Personal Data Protection Act. The Courts decision, published 26 October 2026, imposed a financial penalty of $178,000. The Bee Cheng Hiang voluntary undertaking was published 21 September 2026 and records 95,364 members’ email addresses.",
+      "updates": "Published when a case is concluded. The Courts incident itself was in September 2022; the decision came years later.",
+      "method": "Regulatory findings after investigation or an accepted undertaking.",
+      "gaps": "Only concluded cases. Open December 2026 breaches do not appear here until the PDPC publishes a decision, which can be months later. The public listing page did not itself enumerate every 2026 decision in the fetch used for this check."
+    },
+    {
+      "name": "CSA alerts and advisories",
+      "scope": "Singapore",
+      "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/",
+      "covers": "High-impact cybersecurity activity and recommended action, plus vulnerability alerts. Advisories checked on 30 December 2026 included a 13 November advisory on the recent uptick in reported cyber incidents and a 27 December joint advisory with the police on agentic offensive frameworks.",
+      "updates": "CSA’s site showed a last-updated date of 30 December 2026. Alerts in December included several critical vulnerability notices.",
+      "method": "Official government advisories and alerts.",
+      "gaps": "Not an incident register. CSA does not publish a complete list of organisations that reported a breach. The 21 December rise in the national cyber threat alert level was reported by CNA and The Straits Times and described in the Commissioner’s 23 December open letter; it is a national posture change, not a victim list."
+    },
+    {
+      "name": "SingCERT",
+      "scope": "Singapore",
+      "url": "https://www.csa.gov.sg/resources/singcert/",
+      "covers": "Singapore’s national cyber emergency response team, under CSA. The SingCERT page describes incident response for Singapore constituents and points to alerts, advisories and playbooks.",
+      "updates": "The SingCERT page said it was last updated on 14 December 2026.",
+      "method": "National CERT coordination and public guidance.",
+      "gaps": "SingCERT does not publish a public catalogue of every incident reported to it. Use it to report an incident or read guidance, not to count cases."
+    },
+    {
+      "name": "Hackmageddon",
+      "scope": "Global",
+      "url": "https://www.hackmageddon.com/",
+      "covers": "Twice-monthly cyber-attack timelines and statistics compiled by Paolo Passeri. The homepage said November 2026 had 1,385 incidents, and that 2026 had 3,545+ events.",
+      "updates": "Timelines are published about twice a month. November 2026 statistics were posted on 17 December 2026. The December 2026 timeline page, checked on 30 December, showed 0 vetted incidents.",
+      "method": "Open-source collection from public reports, then vetting into timelines. The site says the sample is only the attacks included in those timelines.",
+      "gaps": "December 2026 Singapore cases were not yet in the vetted December timeline. Earlier 2026 timelines did include some Singapore events, such as the February UNC3886 telco disclosure. The lag means a monthly count is not a live census."
+    },
+    {
+      "name": "StatusPages",
+      "scope": "Global",
+      "url": "https://status-pages.com/cyber/2026",
+      "covers": "A running list of reported cyber attacks, data breaches and hacks. On 30 December 2026 the 2026 page showed 3,834 incidents logged, not the 3,830 figure in the starting brief. December alone showed 1,094.",
+      "updates": "The page said it refreshes every 15 minutes from the news and daily from Have I Been Pwned.",
+      "method": "Automated collection from news headlines, Have I Been Pwned and Wikipedia. StatusPages says it quotes headlines, links to them, and does not itself decide whether an organisation was hacked. Organisations are named automatically, so an entry can be filed under the wrong name.",
+      "gaps": "The same incident can appear twice under different names, as with NHG Health and National Healthcare Group. Several December Singapore cases checked here were missing from the December listing, including IHH Healthcare, Azalea, UOB Kay Hian, Atlas Kitchen, Chan Brothers and Parking.sg. Changi Airport was on a StatusPages organisation page even though it was not in the December listing extract reviewed."
+    },
+    {
+      "name": "Charles Aunger cyber incident tracker",
+      "scope": "Global",
+      "url": "https://charlesaunger.com/cyber-incident-tracker",
+      "covers": "Public reports of cyber incidents, data breaches and major outages since 2022, with a healthcare focus. The tracker said it was last checked on 30 December 2026 at 11:59 UTC.",
+      "updates": "The page says it is updated daily.",
+      "method": "Official disclosures, the California Attorney General and HHS breach registers, research databases and security news. The page says coverage varies by country and industry and that reports can overlap.",
+      "gaps": "Several December Singapore cases were present, including Changi, NHG Health, Singapore Pools, Maybank Singapore, Mount Alvernia, Azalea, UOB Kay Hian and Atlas Kitchen. Endowus, IHH Healthcare, Chan Brothers and Parking.sg were not found in the tracker text checked. Some entries were stale: Azalea’s affected population was still described as unconfirmed, and Mount Alvernia’s count was still described as undisclosed after the hospital had given a figure."
+    },
+    {
+      "name": "CSIS Significant Cyber Incidents",
+      "scope": "Global",
+      "url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+      "covers": "Significant cyber incidents since 2006, focused on government agencies, defence and high-tech companies, or economic crimes with losses of more than a million dollars. The living PDF checked was dated in its filename as 5 November 2026 and listed October 2026 as its latest month.",
+      "updates": "A living document, not a daily feed. The copy checked ran through October 2026.",
+      "method": "CSIS includes an incident if it involves a state-sponsored or privately motivated action from a country of concern, a strategic objective or significant impact, or financial losses exceeding $1 million.",
+      "gaps": "Most Singapore data breaches are outside that threshold. The PDF did include the February 2026 UNC3886 telco campaign and a September 2026 SIMBA breach affecting 23,549 customers. It did not include the December 2026 Changi, NHG Health or Singapore Pools cases."
+    },
+    {
+      "name": "EuRepoC",
+      "scope": "Global",
+      "url": "https://eurepoc.eu/",
+      "covers": "A research database of cyber incidents with a political and state-linked focus. The site says it scans about 3,000 articles from 220 sources daily and codes incidents across about 60 variables. Its Q3 2026 briefing said 227 publicly disclosed cyber operations were added that quarter.",
+      "updates": "The consortium describes the database as continuously updated. The downloadable stable dataset page still advertised an older extract.",
+      "method": "Expert coding of publicly reported incidents, with a higher bar than a news headline list.",
+      "gaps": "Ordinary commercial data breaches are often out of scope. The public table view did not return a usable incident list in the check for this site, so December 2026 Singapore cases could not be confirmed there."
+    },
+    {
+      "name": "The Observatory",
+      "scope": "Global",
+      "url": "https://www.16sectors.org/dashboard",
+      "covers": "A critical-infrastructure incident database. The dashboard said 18,627 incidents, of which 8,182 were marked verified. The Singapore country page said 95 incidents targeting Singapore and was last updated 20 December 2026.",
+      "updates": "Records carry review status. The Singapore page date lagged the newest December disclosures.",
+      "method": "Open-source collection against critical-infrastructure sectors, with reliability ratings and source links. Some records are under review.",
+      "gaps": "The Singapore page listed Changi Airport Group, Atlas Kitchen and several November healthcare cases, but not NHG Health, Singapore Pools, Mount Alvernia, Maybank Singapore, Endowus, IHH, Azalea or UOB Kay Hian. Those later cases fell after the page’s 20 December update, or outside the records then shown."
+    },
+    {
+      "name": "Cyber Attack Tracker",
+      "scope": "Global",
+      "url": "https://cyberattacktracker.com/",
+      "covers": "Cyberattacks on infrastructure and major outages that could hide one. The site said it had documented 458 incidents since 1 September 2023, last updated 29 December 2026, mainly in the United States with Europe secondary.",
+      "updates": "The homepage showed a last update of 29 December 2026 and a live disruption list.",
+      "method": "Curated incident reports with cited coverage. The dataset notes that systematic coverage starts on 1 October 2026 and that earlier incidents are less complete.",
+      "gaps": "Not a Singapore breach log. The December Singapore cases checked for this site were not found on the tracker. It is useful for outages and infrastructure attacks, not for a full breach count."
+    },
+    {
+      "name": "Have I Been Pwned",
+      "scope": "Global",
+      "url": "https://haveibeenpwned.com/",
+      "covers": "Breaches that have been loaded into the service so people can check whether an email address appears in them. The site showed 1,067 pwned websites. Recent additions included Nestlé, added 20 December 2026.",
+      "updates": "Breaches are added when data is obtained and verified for loading. This is not a daily news log.",
+      "method": "Troy Hunt’s breach corpus. A breach is listed when the data has been loaded, not merely when a company discloses an incident.",
+      "gaps": "Changi Airport Group, NHG Health and Singapore Pools did not appear in the breach list checked on 30 December 2026. HIBP is the right place to check an email address, and the wrong place to count every disclosed incident."
+    }
+  ],
+  "crosscheck": {
+    "intro": "Twelve December 2026 Singapore incidents were checked against the trackers on 30 December 2026. Yes means the tracker listed that incident. Partial means a related or stale record. No means it was not found. CSA, SingCERT and PDPC are omitted from the columns because they do not publish a current incident register of this kind.",
+    "columns": ["CFCI", "StatusPages", "Charles Aunger", "Observatory", "Hackmageddon", "CSIS", "HIBP", "Cyber Attack Tracker"],
+    "rows": [
+      {"incident": "Changi Airport Group, disclosed 10 Dec", "results": ["Yes", "Partial", "Yes", "Yes", "No", "No", "No", "No"]},
+      {"incident": "NHG Health, disclosed 24 Dec", "results": ["Yes", "Yes", "Yes", "No", "No", "No", "No", "No"]},
+      {"incident": "Singapore Pools, disclosed 29 Dec", "results": ["Yes", "Yes", "Yes", "No", "No", "No", "No", "No"]},
+      {"incident": "Mount Alvernia Hospital, disclosed 26–28 Dec", "results": ["Yes", "Yes", "Partial", "No", "No", "No", "No", "No"]},
+      {"incident": "Maybank Singapore, disclosed 27 Dec", "results": ["No", "Yes", "Yes", "No", "No", "No", "No", "No"]},
+      {"incident": "IHH Healthcare, disclosed 29 Dec", "results": ["No", "No", "No", "No", "No", "No", "No", "No"]},
+      {"incident": "Endowus, disclosed 29 Dec", "results": ["Yes", "Yes", "No", "No", "No", "No", "No", "No"]},
+      {"incident": "Azalea, disclosed 1 Dec", "results": ["Yes", "No", "Partial", "No", "No", "No", "No", "No"]},
+      {"incident": "UOB Kay Hian, disclosed 3 Dec", "results": ["Yes", "No", "Yes", "No", "No", "No", "No", "No"]},
+      {"incident": "Atlas Kitchen, disclosed 9–10 Dec", "results": ["Yes", "No", "Yes", "Yes", "No", "No", "No", "No"]},
+      {"incident": "Chan Brothers, disclosed 16 Dec", "results": ["Yes", "No", "No", "No", "No", "No", "No", "No"]},
+      {"incident": "Parking.sg, disclosed 14–15 Dec", "results": ["No", "No", "No", "No", "No", "No", "No", "No"]}
+    ]
+  }
+}

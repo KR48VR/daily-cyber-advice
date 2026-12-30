@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-30",
+  "note": "Curated selection of significant incidents, not a complete count. Included where reporting described about 1 million or more records, critical infrastructure, a state-linked operation, or a very large financial loss. For the wider public record, use the trackers on this page.",
+  "incidents": [
+    {
+      "id": "g-2026-woolworths",
+      "organisation": "Woolworths Group",
+      "whatHappened": "Woolworths told the ASX on 4 December 2026 that cyber criminals had accessed a customer database. A later update described a second incident from 8 December that closed eCommerce operations.",
+      "dateDisclosed": "2026-12-04",
+      "dateDetected": "2026-12-04",
+      "scale": "Database contained approximately 14 million Australian member and customer records; the number impacted was still being assessed",
+      "dataTypes": [
+        "Names",
+        "Dates of birth",
+        "Addresses",
+        "Email addresses",
+        "Phone numbers",
+        "Everyday Rewards card numbers"
+      ],
+      "status": "Customer database contained, Woolworths said. Credit card information, bank details and passwords not affected. Stores continued trading; online services were later disrupted.",
+      "whySignificant": "About 14 million records, and later disruption to a major retailer.",
+      "sources": [
+        {
+          "title": "Woolworths ASX announcement, 4 Dec 2026",
+          "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf"
+        },
+        {
+          "title": "ABC News, 4 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078"
+        },
+        {
+          "title": "Woolworths ASX update, 14 Dec 2026",
+          "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-auspost",
+      "organisation": "Australia Post",
+      "whatHappened": "Australia Post said an intruder gained unauthorised access on 4 December 2026 to some customer and team-member data. It began notifying affected people on 8 December.",
+      "dateDisclosed": "2026-12-08",
+      "dateDetected": "2026-12-04",
+      "scale": "About 5 million customers and 335,000 current and former team members",
+      "dataTypes": [
+        "Customer names, addresses and email addresses",
+        "Staff personal, contact and some employment information"
+      ],
+      "status": "Contained, Australia Post said. No banking, credit card, tax file number or identification documents, it said. NSW Supreme Court injunctions were later obtained over the data.",
+      "whySignificant": "About 5 million customer records, plus staff data, at a national postal operator.",
+      "sources": [
+        {
+          "title": "Australia Post incident page",
+          "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
+        },
+        {
+          "title": "ABC News, 8 Dec 2026",
+          "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
+        },
+        {
+          "title": "CNA, 8 Dec 2026",
+          "url": "https://www.channelnewsasia.com/business/australia-post-says-hack-exposes-data-5-million-customers-6635811"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-orlen",
+      "organisation": "Orlen",
+      "whatHappened": "Poland’s Orlen reported a major cyberattack on 17 December 2026. Card payments at some stations were disrupted, gas trading on the Polish Power Exchange was suspended, and operations in several countries were affected. Refineries and power plants continued to operate, the company and officials said.",
+      "dateDisclosed": "2026-12-17",
+      "dateDetected": "2026-12-17",
+      "scale": "Fuel retail and trading disruption across Poland and other European operations; no personal-data count used here",
+      "dataTypes": [
+        "Operational disruption; customer-data impact not established in the sources used"
+      ],
+      "status": "Polish officials said ransomware was used. Attribution was not officially confirmed. Recovery was still incomplete on 22 December, the CEO said.",
+      "whySignificant": "Critical energy and fuel infrastructure, with cross-border operational disruption.",
+      "sources": [
+        {
+          "title": "The Record, 18 Dec 2026",
+          "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+        },
+        {
+          "title": "Euronews, 18 Dec 2026",
+          "url": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries"
+        },
+        {
+          "title": "PAP, 22 Dec 2026",
+          "url": "https://biznes.pap.pl/wiadomosci/firmy/orlen-energy-process-returning-regular-operations-after-cyberattack-ceo"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-lges",
+      "organisation": "LG Energy Solution",
+      "whatHappened": "LG Energy Solution detected an external cyberattack on 6 December 2026 and shut down production at 15 plants. All 15 had resumed by 9 December.",
+      "dateDisclosed": "2026-12-06",
+      "dateDetected": "2026-12-06",
+      "scale": "15 plants halted; production restored after 87 hours",
+      "dataTypes": [
+        "Operational disruption; the company said it found no theft of technology or loss of factory control"
+      ],
+      "status": "All plants back online by 9 December. Korean police opened a formal investigation. Cause described in reporting as a suspected ransomware attack; the company did not fully confirm that description in the Yonhap report.",
+      "whySignificant": "Critical manufacturing shutdown across six countries.",
+      "sources": [
+        {
+          "title": "Yonhap, 9 Dec 2026",
+          "url": "https://en.yna.co.kr/view/AEN20261209004551320"
+        },
+        {
+          "title": "The Elec, 10 Dec 2026",
+          "url": "https://www.thelec.net/news/articleView.html?idxno=16334"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-nestle",
+      "organisation": "Nestlé",
+      "whatHappened": "Nestlé said on 10 December 2026 that it had identified unauthorised third-party access to some company data, including employee information and certain consumer and partner data. Have I Been Pwned later said a published directory contained more than 1 million unique email addresses.",
+      "dateDisclosed": "2026-12-10",
+      "dateDetected": null,
+      "scale": "Nestlé did not publish a headcount. HIBP said more than 1 million unique email addresses were in the published directory.",
+      "dataTypes": [
+        "Employee and guest directory data, including email addresses, names, job titles, phone numbers and locations, as described by HIBP"
+      ],
+      "status": "Contained, Nestlé said. Operations unaffected. Authorities and, where appropriate, individuals notified.",
+      "whySignificant": "More than 1 million email addresses in the directory data loaded by Have I Been Pwned.",
+      "sources": [
+        {
+          "title": "SecurityWeek, 22 Dec 2026",
+          "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
+        },
+        {
+          "title": "Have I Been Pwned: Nestlé",
+          "url": "https://haveibeenpwned.com/Breach/Nestle"
+        },
+        {
+          "title": "BleepingComputer, 21 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-kepco",
+      "organisation": "Korea Electric Power Corporation",
+      "whatHappened": "KEPCO said an external attacker accessed its KEPCO ON customer platform and electronic procurement system and stole personal data. Reuters later reported that the same November breach leaked six confidential Air Force documents.",
+      "dateDisclosed": "2026-11-22",
+      "dateDetected": "2026-11-20",
+      "scale": "About 1.52 million people",
+      "dataTypes": [
+        "Names",
+        "Resident registration numbers",
+        "Bank and card details for KEPCO ON users",
+        "Procurement-system contact and identity details"
+      ],
+      "status": "External access blocked and services suspended, KEPCO said. Investigation with national agencies. Military-document leak acknowledged in December.",
+      "whySignificant": "About 1.52 million records, and leak of restricted military documents from a state power company.",
+      "sources": [
+        {
+          "title": "Yonhap, 22 Nov 2026",
+          "url": "https://en.yna.co.kr/view/AEN20261122002700315"
+        },
+        {
+          "title": "SBS, 22 Nov 2026",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008857930"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-binance",
+      "organisation": "Binance",
+      "whatHappened": "Binance reported a security incident on 29 October 2026 in which cryptocurrency was drained from wallets used to process transactions. Reuters reported about $6.3 billion was stolen. The FBI later said North Korea’s TraderTraitor unit was responsible.",
+      "dateDisclosed": "2026-10-29",
+      "dateDetected": "2026-10-29",
+      "scale": "About $6.3 billion, as reported by Reuters",
+      "dataTypes": [
+        "Cryptocurrency theft; not a personal-data count"
+      ],
+      "status": "Binance said it would cover losses and later said it had replaced most of the stolen assets. Withdrawals were halted and then restored.",
+      "whySignificant": "Very large financial loss, and FBI attribution to a North Korean state-sponsored unit.",
+      "sources": [
+        {
+          "title": "Reuters, 29 Oct 2026",
+          "url": "https://www.reuters.com/3fec1b0a85a0/legal/transactional/tether-circle-freeze-238-billion-after-binance-reports-security-incident-2026-10-29/"
+        },
+        {
+          "title": "AP, 30 Oct 2026",
+          "url": "https://apnews.com/article/binance-cryptocurrency-security-hack-north-korea-550e9b876550f71f07098494fe735beb"
+        },
+        {
+          "title": "NBC News / Reuters, 31 Oct 2026",
+          "url": "https://www.nbcnews.com/business/business-news/fbi-says-north-korea-was-6-billion-binance-crypto-hack-rcna606758"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-changi",
+      "organisation": "Changi Airport Group",
+      "whatHappened": "See the Singapore log. Included here because about 1.7 million passengers’ booking and passport data was reported stolen.",
+      "dateDisclosed": "2026-12-10",
+      "dateDetected": "2026-12-06",
+      "scale": "About 1.7 million passengers",
+      "dataTypes": [
+        "Flight-booking personal data",
+        "Passport information"
+      ],
+      "status": "Investigations ongoing. Critical airport systems not affected, CAG said.",
+      "whySignificant": "About 1.7 million records, including passport information, at a major airport operator.",
+      "sources": [
+        {
+          "title": "Changi Airport Group statement",
+          "url": "https://www.changiairport.com/en/corporate/our-media-hub/newsroom/2026/cybersecurity-incident.html"
+        },
+        {
+          "title": "CNA, 10 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/changi-airport-cybersecurity-data-passport-6688226"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-nhg",
+      "organisation": "NHG Health",
+      "whatHappened": "See the Singapore log. Included here because about 1.1 million people’s personal information was accessed.",
+      "dateDisclosed": "2026-12-24",
+      "dateDetected": "2026-12-22",
+      "scale": "About 1.1 million people",
+      "dataTypes": [
+        "Names",
+        "Contact details",
+        "NRIC numbers",
+        "Administrative health codes",
+        "Healthier SG information for about 246,000 people"
+      ],
+      "status": "Investigations ongoing. Medical records held separately and not accessed, NHG Health said.",
+      "whySignificant": "About 1.1 million records at a public healthcare cluster.",
+      "sources": [
+        {
+          "title": "NHG Health statement",
+          "url": "https://www.nhghealth.com.sg/news/Cybersecurity-Incident-Involving-Customer-Relationship-Management-System"
+        },
+        {
+          "title": "CNA, 24 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-unc3886",
+      "organisation": "Singapore telecommunications sector",
+      "whatHappened": "See the Singapore log. CSA said UNC3886, described by Mandiant as a suspected China-nexus espionage actor, targeted all four major telcos.",
+      "dateDisclosed": "2026-02-09",
+      "dateDetected": null,
+      "scale": "Four national telecommunications operators",
+      "dataTypes": [
+        "Limited technical data, CSA said; no evidence customer records were stolen"
+      ],
+      "status": "Contained through Operation CYBER GUARDIAN.",
+      "whySignificant": "State-linked campaign against critical telecommunications infrastructure.",
+      "sources": [
+        {
+          "title": "CSA press release, 9 Feb 2026",
+          "url": "https://www.csa.gov.sg/news-events/press-releases/largest-multi-agency-cyber-operation-mounted-to-counter-threat-posed-by-advanced-persistent-threat--apt--actor-unc3886-to-singapore-s-telecommunications-sector/"
+        },
+        {
+          "title": "CNA, 9 Feb 2026",
+          "url": "https://www.channelnewsasia.com/singapore/unc3886-cyberattack-targets-singapore-telcos-threat-contained-5916906"
+        }
+      ]
+    }
+  ]
+}
