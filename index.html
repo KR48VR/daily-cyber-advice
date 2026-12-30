@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Cyber Advice</title>
+    <meta
+      name="description"
+      content="Independent record of Mike’s daily cybersecurity advice from @mlosap, plus a sourced log of Singapore and major global cyber incidents."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <p class="eyebrow">Independent companion</p>
+        <h1>Daily Cyber Advice</h1>
+        <p class="lede" id="tagline">
+          A public record of one cybersecurity action a day, with notes on how to put each tip to use.
+        </p>
+        <p class="credit">
+          Advice by
+          <a id="author-link" href="https://x.com/mlosap">Mike, mlo (@mlosap)</a>
+        </p>
+      </div>
+    </header>
+
+    <nav class="tabs wrap" aria-label="Site sections">
+      <a href="#advice" id="tab-advice" data-tab="advice">Advice</a>
+      <a href="#incidents" id="tab-incidents" data-tab="incidents">Incidents</a>
+    </nav>
+
+    <main id="main" class="wrap">
+      <noscript>
+        <p class="banner">
+          This page needs JavaScript to render
+          <a href="advice.json">advice.json</a>,
+          <a href="incidents-sg.json">incidents-sg.json</a>
+          and
+          <a href="incidents-global.json">incidents-global.json</a>.
+        </p>
+      </noscript>
+
+      <div id="panel-advice" data-panel="advice">
+        <section class="overview" aria-labelledby="overview-heading">
+          <h2 id="overview-heading">The series</h2>
+          <p id="overview-text">Loading the series record…</p>
+          <dl class="meta-list">
+            <div>
+              <dt>Series intro</dt>
+              <dd>
+                <a id="intro-link" href="https://x.com/mlosap/status/2137968822795550999"
+                  >Read Mike’s intro post</a
+                >
+              </dd>
+            </div>
+            <div>
+              <dt>Last checked</dt>
+              <dd id="last-checked">—</dd>
+            </div>
+            <div>
+              <dt>Days recorded</dt>
+              <dd id="day-count">—</dd>
+            </div>
+          </dl>
+          <blockquote class="intro-quote" id="intro-quote" hidden>
+            <p id="intro-quote-text"></p>
+            <footer>
+              <a id="intro-quote-link" href="https://x.com/mlosap/status/2137968822795550999"
+                >mlo (@mlosap), series intro</a
+              >
+            </footer>
+          </blockquote>
+          <p class="note" id="last-checked-note"></p>
+        </section>
+
+        <section aria-labelledby="days-heading">
+          <div class="section-head">
+            <h2 id="days-heading">Advice, newest first</h2>
+          </div>
+          <p id="advice-status" class="status" role="status" aria-live="polite"></p>
+          <div id="days" class="days"></div>
+        </section>
+      </div>
+
+      <div id="panel-incidents" data-panel="incidents" hidden>
+        <section class="overview" aria-labelledby="incidents-heading">
+          <h2 id="incidents-heading">Incidents</h2>
+          <p id="coverage-answer">
+            No single public source is a complete record of cybersecurity incidents in Singapore or
+            worldwide.
+          </p>
+          <p class="note" id="coverage-detail"></p>
+        </section>
+
+        <section aria-labelledby="trackers-heading">
+          <h2 id="trackers-heading">Existing trackers</h2>
+          <p>
+            These sources already collect incident reports. This site points to them and does not
+            copy their data.
+          </p>
+          <div id="trackers" class="stack"></div>
+        </section>
+
+        <section aria-labelledby="crosscheck-heading">
+          <h2 id="crosscheck-heading">December 2026 Singapore cross-check</h2>
+          <p id="crosscheck-intro"></p>
+          <p class="note table-hint">On a narrow screen, scroll the table sideways to see every tracker.</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="December 2026 Singapore tracker cross-check">
+            <table id="crosscheck-table">
+              <caption class="visually-hidden">
+                Which trackers listed each checked December 2026 Singapore incident
+              </caption>
+              <thead></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section aria-labelledby="sg-heading">
+          <div class="section-head">
+            <h2 id="sg-heading">Singapore incident log</h2>
+            <p class="note" id="sg-updated"></p>
+          </div>
+          <p id="sg-note"></p>
+          <div id="sg-incidents" class="stack"></div>
+        </section>
+
+        <section aria-labelledby="global-heading">
+          <div class="section-head">
+            <h2 id="global-heading">Global major incidents</h2>
+            <p class="note" id="global-updated"></p>
+          </div>
+          <p id="global-note"></p>
+          <div id="global-incidents" class="stack"></div>
+        </section>
+        <p id="incidents-status" class="status" role="status" aria-live="polite"></p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p id="disclaimer">
+          This is an independent, unofficial companion. It is not affiliated with Mike or @mlosap.
+        </p>
+        <p>
+          <a href="https://x.com/mlosap">Mike’s profile on X</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

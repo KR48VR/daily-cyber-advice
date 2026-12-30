@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "site": {
+    "title": "Daily Cyber Advice",
+    "tagline": "An independent record of Mike’s daily cybersecurity advice, with practical steps for putting each tip to work.",
+    "author": {
+      "displayName": "mlo",
+      "creditName": "Mike",
+      "handle": "mlosap",
+      "profileUrl": "https://x.com/mlosap"
+    },
+    "intro": {
+      "url": "https://x.com/mlosap/status/2137968822795550999",
+      "postedAtUtc": "2026-12-29T17:47:43Z",
+      "postedAtSgt": "2026-12-30T01:47:43+08:00",
+      "quote": "I'm going to post daily cybersecurity advice. One post a day - something you can do to strengthen your posture. This is in response to the number of calls for help I've gotten over this last week. They're in no particular order of importance but provide value in some way. 1/2"
+    },
+    "overview": "Mike (@mlosap, display name mlo) posts one short cybersecurity action a day. This site records only those advice posts, quotes his words, and adds implementation notes: why the tip matters, how a household or a small IT team can apply it, official vendor documentation, and a prompt you can send to an AI assistant when that helps. His replies and other posts are left out. Mike has said his posts auto-delete after 90 days, so this page keeps a durable copy of the advice itself.",
+    "lastChecked": "2026-12-30",
+    "lastCheckedNote": "Checked @mlosap on 30 Dec 2026. Day 1 is the only advice post in the series so far.",
+    "disclaimer": "This is an independent, unofficial companion. It is not affiliated with Mike, mlo, @mlosap, Palantir, or any DNS vendor named in the advice. Quotes are limited to his short advice posts."
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": {
+        "utc": "2026-12-29T17:49:46Z",
+        "sgt": "2026-12-30T01:49:46+08:00",
+        "labelSgt": "30 Dec 2026, 01:49 SGT",
+        "labelUtc": "29 Dec 2026, 17:49 UTC"
+      },
+      "postUrl": "https://x.com/mlosap/status/2137969340271989192",
+      "quote": {
+        "text": "2/2\n\nToday - Filter your DNS. \nCisco Umbrella / OpenDNS\nNextdNS \nQuad9\n\nIts easy to set up and distupts SO much. Easily best value for your buck... Buy the subscription, flip on the security features, ingest logs and profit.",
+        "attribution": "mlo (@mlosap)",
+        "url": "https://x.com/mlosap/status/2137969340271989192"
+      },
+      "summary": "Point your DNS at a filtering resolver, turn on its security blocks, and review the logs.",
+      "whyItMatters": "Almost every connection starts with a DNS lookup. A filtering resolver can refuse lookups for known malware, phishing, and command-and-control domains before the device ever connects. That blocks a large class of commodity attacks with one network or device setting. It is not a full security stack: it does not inspect page content, stop malware already on a device, or protect a connection that never uses your chosen resolver. Treat it as a high-value first control, then keep patching, backups, and account security in place.",
+      "practice": {
+        "household": [
+          "Pick one resolver and stay with it. Quad9’s 9.9.9.9 service is a free, threat-blocking public resolver. OpenDNS Home and FamilyShield are listed as free on OpenDNS’s site. NextDNS is account-based and, with a default configuration, filters nothing until you turn protections on. Cisco Umbrella is the organization product in the Cisco/OpenDNS family. Check each vendor’s current plans yourself; this site does not list prices.",
+          "Prefer the router when you can. Changing DNS on the home router covers phones, laptops, TVs, and other devices that use the network’s DNS. If the router cannot do this, or you need protection off the home network, set DNS on each device instead. Router setup does not follow a laptop onto café Wi-Fi or cellular data.",
+          "Use the vendor’s published addresses or encrypted endpoints. OpenDNS: 208.67.222.222 and 208.67.220.220 (FamilyShield uses 208.67.222.123 and 208.67.220.123). Quad9 threat blocking: 9.9.9.9 and 149.112.112.112, with DNS over TLS at dns.quad9.net and DNS over HTTPS at https://dns.quad9.net/dns-query. NextDNS: use the Setup tab at my.nextdns.io for your profile’s DNS-over-HTTPS, DNS-over-TLS, IPv6, or linked-IP values. Prefer DNS over HTTPS or DNS over TLS when the device or router supports it, so lookups are encrypted and harder to redirect.",
+          "Turn the security features on. For NextDNS, open the Security tab and enable the threat protections you want; the help center states that a default configuration with no blocklist or denylist filters no content, not even malicious domains. For OpenDNS Home, sign in to the dashboard and enable phishing protection and any content filters you want. Quad9’s 9.9.9.9 service blocks known malicious domains by default; 9.9.9.10 is the Quad9 service without threat blocking, so do not use that one for this tip.",
+          "Stop bypasses. Some browsers send DNS over HTTPS to a different resolver and skip your setting. VPNs often ignore router or system DNS; set the filtering resolver in the VPN client if you want filtering while the VPN is on. Apple Private Relay and similar privacy relays also use their own DNS. After a change, flush the local DNS cache or reconnect so devices pick up the new resolver.",
+          "Test that it works. OpenDNS: visit welcome.opendns.com, and use internetbadguys.com as a phishing-domain check. NextDNS: visit test.nextdns.io and confirm the page reports that the device is using your configuration. Quad9: visit on.quad9.net. If you enabled encryption, Quad9’s protocol test is Resolve-DnsName -Type txt proto.on.quad9.net. on Windows, or dig +short txt proto.on.quad9.net. on macOS or Linux; a missing answer means Quad9 was not used.",
+          "Know the trade-offs. The resolver can see the domains your devices look up. Quad9 says it does not log end-user IP addresses. NextDNS says it logs only if you enable logs, and you can set retention or turn logs off. OpenDNS and Cisco publish their own privacy statements. DNS filtering will not stop a malicious file you already downloaded, a phishing page on a brand-new or otherwise legitimate domain, a connection made straight to an IP address, or traffic inside a VPN or app that uses another resolver. A false block can break a legitimate site; keep a short allowlist process."
+        ],
+        "smallBusiness": [
+          "Use an organization resolver if you need identities, policies, and retained logs. Cisco Umbrella is built for that: add a network identity, point the network’s DNS to Umbrella, optionally deploy roaming clients or virtual appliances, then add a DNS policy. OpenDNS Home is aimed at home and small-business use and is a lighter option when you do not need Umbrella’s organization features. Confirm current product names and plans on Cisco’s site.",
+          "Cover every egress path. Set DNS on the office router or firewall, and decide how roaming laptops resolve names off-network. If staff use a VPN, confirm whether the VPN client overrides DNS. Document the resolver addresses so a later ISP or firewall change does not silently revert to unfiltered DNS.",
+          "Turn on security category blocking and logging. In Umbrella, Cisco’s policy guidance recommends enforcing security at the DNS layer, and logging can be set to record requests. For NextDNS in a small team, enable the Security tab protections and decide whether logs are needed; NextDNS lets you control whether logs exist, how long they are kept, and where they are stored. Review blocked lookups for infected devices and for false positives.",
+          "Prefer encrypted DNS where you operate the clients, and prevent unmanaged bypass. Cisco documents Umbrella DNS over HTTPS at https://doh.umbrella.com/dns-query. Browsers can also send DNS over HTTPS to other providers and skip your policy. Cisco’s guidance is to keep clients on the intended resolver and, where you need enforcement, to block other DNS-over-HTTPS providers so browsers fall back to system DNS.",
+          "Test before you call it done. From a managed device, confirm the Umbrella or OpenDNS test page, confirm a known blocked test domain fails, and confirm a normal business site still loads. Check that guest Wi-Fi, servers, and IoT devices use the same filtering path or an intentional exception.",
+          "Plan the limits. DNS filtering does not replace endpoint protection, email filtering, MFA, or backups. It also does not see full URLs or page content. Keep an allowlist owner, a log-retention decision that matches your privacy obligations, and a rollback plan if a block interrupts a critical service."
+        ]
+      },
+      "links": [
+        {
+          "title": "OpenDNS setup guide and resolver addresses",
+          "url": "https://www.opendns.com/setupguide/",
+          "vendor": "OpenDNS"
+        },
+        {
+          "title": "OpenDNS home and small-business services",
+          "url": "https://www.opendns.com/home-internet-security/",
+          "vendor": "OpenDNS"
+        },
+        {
+          "title": "OpenDNS settings test",
+          "url": "https://welcome.opendns.com/",
+          "vendor": "OpenDNS"
+        },
+        {
+          "title": "OpenDNS phishing test domain",
+          "url": "https://www.internetbadguys.com/",
+          "vendor": "OpenDNS"
+        },
+        {
+          "title": "Cisco Umbrella DNS: get started",
+          "url": "https://securitydocs.cisco.com/docs/umbrella-dns/olh/144306.dita",
+          "vendor": "Cisco"
+        },
+        {
+          "title": "Configure OpenDNS on Windows 11, macOS, and Linux",
+          "url": "https://www.cisco.com/c/en/us/support/docs/security/umbrella/225802-configure-opendns-on-windows-11-macos.html",
+          "vendor": "Cisco"
+        },
+        {
+          "title": "Configure DNS over HTTPS with Cisco Umbrella",
+          "url": "https://www.cisco.com/c/en/us/support/docs/security/umbrella/224705-configure-dns-over-https-doh-with.html",
+          "vendor": "Cisco"
+        },
+        {
+          "title": "Cisco Umbrella and browser DNS over HTTPS defaults",
+          "url": "https://www.cisco.com/c/en/us/support/docs/security/umbrella/224912-configure-web-browsers-and-dns-over.html",
+          "vendor": "Cisco"
+        },
+        {
+          "title": "NextDNS setup",
+          "url": "https://my.nextdns.io/start",
+          "vendor": "NextDNS"
+        },
+        {
+          "title": "NextDNS: which setup type to use",
+          "url": "https://help.nextdns.io/t/m1hmv0k/which-setup-type-to-use",
+          "vendor": "NextDNS"
+        },
+        {
+          "title": "NextDNS: default configuration does not filter",
+          "url": "https://help.nextdns.io/t/m1hmvag/will-nextdns-filter-content",
+          "vendor": "NextDNS"
+        },
+        {
+          "title": "NextDNS configuration test",
+          "url": "https://test.nextdns.io/",
+          "vendor": "NextDNS"
+        },
+        {
+          "title": "NextDNS privacy policy",
+          "url": "https://nextdns.io/privacy",
+          "vendor": "NextDNS"
+        },
+        {
+          "title": "Quad9 documentation overview",
+          "url": "https://docs.quad9.net/",
+          "vendor": "Quad9"
+        },
+        {
+          "title": "Quad9 service addresses, DoH, and DoT",
+          "url": "https://docs.quad9.net/services/",
+          "vendor": "Quad9"
+        },
+        {
+          "title": "Quad9 setup guides",
+          "url": "https://docs.quad9.net/",
+          "vendor": "Quad9"
+        },
+        {
+          "title": "Quad9 Windows 11 encrypted setup",
+          "url": "https://docs.quad9.net/Setup_Guides/Windows/Windows_11_%28Encrypted%29/",
+          "vendor": "Quad9"
+        },
+        {
+          "title": "Quad9 configuration and protocol tests",
+          "url": "https://docs.quad9.net/FAQs/",
+          "vendor": "Quad9"
+        },
+        {
+          "title": "Quad9 privacy policy",
+          "url": "https://quad9.net/privacy/policy/",
+          "vendor": "Quad9"
+        },
+        {
+          "title": "Quad9 in-use test",
+          "url": "https://on.quad9.net/",
+          "vendor": "Quad9"
+        }
+      ],
+      "prompt": "I want to filter DNS as a practical security step. Ask me whether this is for a household or a small business, my router model, my devices (Windows, macOS, iPhone, Android, Linux), and whether I use a VPN. Then recommend one of Cisco Umbrella / OpenDNS, NextDNS, or Quad9 using only official vendor documentation. Give router-level steps first and device-level fallback steps second. Include DNS over HTTPS or DNS over TLS if my equipment supports it, which security features I must turn on, how to test that filtering is actually working, and what DNS filtering will not stop. Do not invent prices. Remind me to check the vendor’s current plans.",
+      "difficulty": "Easy to moderate",
+      "timeEstimate": "15–40 minutes for a household; longer for a small business that needs policies, roaming clients, and log review"
+    }
+  ]
+}
