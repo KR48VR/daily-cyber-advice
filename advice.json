@@ -16,8 +16,8 @@
       "quote": "I'm going to post daily cybersecurity advice. One post a day - something you can do to strengthen your posture. This is in response to the number of calls for help I've gotten over this last week. They're in no particular order of importance but provide value in some way. 1/2"
     },
     "overview": "Mike (@mlosap, display name mlo) posts one short cybersecurity action a day. This site records only those advice posts, quotes his words, and adds implementation notes: why the tip matters, how a household or a small IT team can apply it, official vendor documentation, and a prompt you can send to an AI assistant when that helps. His replies and other posts are left out. Mike has said his posts auto-delete after 90 days, so this page keeps a durable copy of the advice itself.",
-    "lastChecked": "2026-12-30",
-    "lastCheckedNote": "Checked @mlosap on 30 Dec 2026. Day 1 is the only advice post in the series so far.",
+    "lastChecked": "2026-12-31",
+    "lastCheckedNote": "Checked @mlosap on 31 Dec 2026. Days 1 and 2 are recorded; Day 2, on SPF, DKIM and DMARC, is the latest advice post.",
     "disclaimer": "This is an independent, unofficial companion. It is not affiliated with Mike, mlo, @mlosap, Palantir, or any DNS vendor named in the advice. Quotes are limited to his short advice posts."
   },
   "days": [
@@ -161,6 +161,73 @@
       "prompt": "I want to filter DNS as a practical security step. Ask me whether this is for a household or a small business, my router model, my devices (Windows, macOS, iPhone, Android, Linux), and whether I use a VPN. Then recommend one of Cisco Umbrella / OpenDNS, NextDNS, or Quad9 using only official vendor documentation. Give router-level steps first and device-level fallback steps second. Include DNS over HTTPS or DNS over TLS if my equipment supports it, which security features I must turn on, how to test that filtering is actually working, and what DNS filtering will not stop. Do not invent prices. Remind me to check the vendor’s current plans.",
       "difficulty": "Easy to moderate",
       "timeEstimate": "15–40 minutes for a household; longer for a small business that needs policies, roaming clients, and log review"
+    },
+    {
+      "day": 2,
+      "date": {
+        "utc": "2026-12-30T17:35:33Z",
+        "sgt": "2026-12-31T01:35:33+08:00",
+        "labelSgt": "31 Dec 2026, 01:35 SGT",
+        "labelUtc": "30 Dec 2026, 17:35 UTC"
+      },
+      "postUrl": "https://x.com/mlosap/status/2138328150647943467",
+      "quote": {
+        "text": "If you own a domain that sends or receives email, make sure your SPF, DKIM, and DMARC DNS records are solid - this dramatically limits the ability for a threat actor to spoof your domain and send malicious email pretending to be you.",
+        "attribution": "Excerpt from mlo (@mlosap); see the original post for the full advice",
+        "url": "https://x.com/mlosap/status/2138328150647943467"
+      },
+      "summary": "Set up SPF, DKIM and DMARC for your email domains, start by monitoring, and tighten the settings after reviewing reports.",
+      "whyItMatters": "SPF lists the mail servers and services allowed to send email for your domain. DKIM adds a digital signature so recipients can check that a message was signed by your domain and was not altered. DMARC checks that SPF or DKIM passes and matches the visible From domain, tells receiving servers how to handle messages that fail, and can send you reports about who is sending mail as your domain. Together they make it much harder for someone to send phishing email that appears to come from your domain. They do not stop messages from look-alike domains, impersonation through display names, or email sent from a legitimate account that has been compromised.",
+      "practice": {
+        "household": [
+          "Check whether you own the email domain. If you use an address from a personal mail provider, such as Gmail or Outlook.com, the provider manages that domain’s email records. If you own a domain that sends or receives email, continue with the steps below.",
+          "Check your current setup at Hardenize. Green means the records have valid syntax; it does not necessarily mean the settings are strict. Look for a short SPF list ending in -all and a DMARC policy of p=reject for the main domain and sp=reject for subdomains as the eventual target.",
+          "List everything that sends email as your domain, including your mail provider and any website contact forms. Publish one SPF record in DNS that includes only those senders. Keep the list short: each added service increases risk, and SPF evaluation is limited to 10 DNS lookups.",
+          "Turn on DKIM by following your email provider’s guide, such as Microsoft 365 or Google Workspace. Send a test email and check its full headers to confirm that DKIM passed.",
+          "Set up DMARC with aggregate reports sent to an address you check. Start in monitoring mode with DMARC p=none and the SPF soft-fail ending ~all. Review the reports for about a week and fix any legitimate sender that fails.",
+          "Once the reports show that your legitimate mail passes, change SPF to end in -all and DMARC to p=reject and sp=reject. Check the domain again and send another test email.",
+          "You can also look up the public records of organisations you regularly deal with in Hardenize. If a domain appears to lack these protections, be especially careful with requests for payment or personal information and verify them through a separate channel."
+        ],
+        "smallBusiness": [
+          "Inventory every domain and subdomain, and every service that sends email for them, such as Microsoft 365, Google Workspace, billing systems, support desks, newsletters and website forms. Record who owns each service and remove senders you no longer use.",
+          "Check each domain with Hardenize. Use it as a starting point: a green result only indicates valid syntax. Mike’s target is a tight SPF list ending in -all, with DMARC set to p=reject for the main domain and sp=reject for subdomains.",
+          "Build or correct a single SPF record for each sending domain, and publish it in DNS. Include only the services you need, and stay within SPF’s limit of 10 DNS lookups. MxToolbox’s SPF Record Generator can help create the record.",
+          "Enable DKIM with the official Microsoft 365 or Google Workspace guide, and set it up for third-party sending services that support it. Send test emails from each service and inspect the headers to confirm DKIM signing and DMARC alignment.",
+          "Roll out DMARC gradually. Start with p=none and SPF ~all, and use an aggregate reporting address (rua) that your team reads. Review the reports for about a week, identify missing legitimate senders, fix them, and confirm that legitimate mail from regular and less frequent senders passes.",
+          "When the reports show that legitimate senders pass, tighten SPF to -all and DMARC to p=reject and sp=reject. You can use p=quarantine as an intermediate step. Keep reading the reports afterwards, and update the records whenever you add or remove a sending service.",
+          "Check the public email records of partner companies you do business with. If their records are weak, ask them through your normal contact to improve SPF, DKIM and DMARC, and offer help or guidance."
+        ]
+      },
+      "links": [
+        {
+          "title": "How to use DKIM for email in your custom domain",
+          "url": "https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dkim-configure",
+          "vendor": "Microsoft"
+        },
+        {
+          "title": "Set up DKIM",
+          "url": "https://knowledge.workspace.google.com/admin/security/set-up-dkim",
+          "vendor": "Google Workspace"
+        },
+        {
+          "title": "Check your domain",
+          "url": "https://www.hardenize.com",
+          "vendor": "Hardenize"
+        },
+        {
+          "title": "SPF Record Generator",
+          "url": "https://mxtoolbox.com/SPFRecordGenerator.aspx",
+          "vendor": "MxToolbox"
+        },
+        {
+          "title": "DMARC Check Tool",
+          "url": "https://mxtoolbox.com/dmarc.aspx",
+          "vendor": "MxToolbox"
+        }
+      ],
+      "prompt": "I want to set up SPF, DKIM and DMARC to protect my email domain from spoofing. Ask me whether this is for a personal domain or a business, which domains and subdomains I own, my email provider and DNS host, every service that sends email for me, and my current public SPF, DKIM and DMARC records or Hardenize results. Do not ask for passwords or private keys. Using official documentation, explain what is missing and propose changes. Start with DMARC p=none and SPF ~all, tell me how to receive and review DMARC reports for about a week, and explain how to confirm that every legitimate sender passes before tightening to SPF -all and DMARC p=reject with sp=reject. Keep the SPF list short and within its DNS lookup limit. Include how to test the setup and how to check the public records of partner companies. Do not invent prices.",
+      "difficulty": "Moderate",
+      "timeEstimate": "1–2 hours for initial setup, plus about a week of monitoring before tightening the policy"
     }
   ]
 }
