@@ -97,7 +97,14 @@ function renderDay(day) {
   const quote = el("blockquote", { className: "quote" });
   quote.append(el("p", { text: day.quote.text }));
   const footer = el("footer");
-  footer.append(link(day.quote.url, `${day.quote.attribution}, original post`));
+  const quoteLabel = day.quote.attribution.startsWith("Excerpt from ")
+    ? `${day.quote.attribution}. Read the full original post`
+    : `${day.quote.attribution}, original post`;
+  footer.append(link(day.quote.url, quoteLabel));
+  (day.additionalPosts || []).forEach((post) => {
+    footer.append(document.createTextNode(" · "));
+    footer.append(link(post.url, post.title));
+  });
   quote.append(footer);
   card.append(quote);
 

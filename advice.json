@@ -16,8 +16,8 @@
       "quote": "I'm going to post daily cybersecurity advice. One post a day - something you can do to strengthen your posture. This is in response to the number of calls for help I've gotten over this last week. They're in no particular order of importance but provide value in some way. 1/2"
     },
     "overview": "Mike (@mlosap, display name mlo) posts one short cybersecurity action a day. This site records only those advice posts, quotes his words, and adds implementation notes: why the tip matters, how a household or a small IT team can apply it, official vendor documentation, and a prompt you can send to an AI assistant when that helps. His replies and other posts are left out. Mike has said his posts auto-delete after 90 days, so this page keeps a durable copy of the advice itself.",
-    "lastChecked": "2026-12-31",
-    "lastCheckedNote": "Checked @mlosap on 31 Dec 2026. Days 1 and 2 are recorded; Day 2, on SPF, DKIM and DMARC, is the latest advice post.",
+    "lastChecked": "2027-01-01",
+    "lastCheckedNote": "Checked @mlosap on 1 Jan 2027. Days 1 to 3 are recorded; Day 3, on blocking web ads, is the latest advice post.",
     "disclaimer": "This is an independent, unofficial companion. It is not affiliated with Mike, mlo, @mlosap, Palantir, or any DNS vendor named in the advice. Quotes are limited to his short advice posts."
   },
   "days": [
@@ -173,7 +173,7 @@
       "postUrl": "https://x.com/mlosap/status/2138328150647943467",
       "quote": {
         "text": "If you own a domain that sends or receives email, make sure your SPF, DKIM, and DMARC DNS records are solid - this dramatically limits the ability for a threat actor to spoof your domain and send malicious email pretending to be you.",
-        "attribution": "Excerpt from mlo (@mlosap); see the original post for the full advice",
+        "attribution": "Excerpt from mlo (@mlosap)",
         "url": "https://x.com/mlosap/status/2138328150647943467"
       },
       "summary": "Set up SPF, DKIM and DMARC for your email domains, start by monitoring, and tighten the settings after reviewing reports.",
@@ -228,6 +228,80 @@
       "prompt": "I want to set up SPF, DKIM and DMARC to protect my email domain from spoofing. Ask me whether this is for a personal domain or a business, which domains and subdomains I own, my email provider and DNS host, every service that sends email for me, and my current public SPF, DKIM and DMARC records or Hardenize results. Do not ask for passwords or private keys. Using official documentation, explain what is missing and propose changes. Start with DMARC p=none and SPF ~all, tell me how to receive and review DMARC reports for about a week, and explain how to confirm that every legitimate sender passes before tightening to SPF -all and DMARC p=reject with sp=reject. Keep the SPF list short and within its DNS lookup limit. Include how to test the setup and how to check the public records of partner companies. Do not invent prices.",
       "difficulty": "Moderate",
       "timeEstimate": "1–2 hours for initial setup, plus about a week of monitoring before tightening the policy"
+    },
+    {
+      "day": 3,
+      "date": {
+        "utc": "2026-12-31T17:08:00Z",
+        "sgt": "2027-01-01T01:08:00+08:00",
+        "labelSgt": "1 Jan 2027, 01:08 SGT",
+        "labelUtc": "31 Dec 2026, 17:08 UTC"
+      },
+      "postUrl": "https://x.com/mlosap/status/2138683603164995689",
+      "quote": {
+        "text": "Cyber threat actors buy ads on the same platforms legit companies use, and they use them to push malware at the exact people they want to hit.",
+        "attribution": "Excerpt from mlo (@mlosap), part 1/2",
+        "url": "https://x.com/mlosap/status/2138683603164995689"
+      },
+      "additionalPosts": [
+        {
+          "title": "Mike's Day 3 post, part 2/2",
+          "url": "https://x.com/mlosap/status/2138683603756396915"
+        }
+      ],
+      "summary": "Block web ads, starting with DNS filtering, to reduce exposure to malicious advertisements.",
+      "whyItMatters": "Mike argues that web ads are a security problem as well as a nuisance. Attackers can buy advertising on the same platforms as legitimate companies and target people searching for particular software, a practice known as malvertising. As an example, Mike recounts the Binance theft: according to him, attackers stole about $6.3 billion on 29 October, which he says the FBI attributed to the North Korean group TraderTraitor. He writes that the campaign began when an engineer searching for an AI coding tool installed a tampered Homebrew download, promoted, according to Reuters as cited by Mike, through an ad above the real result. In his account, the attackers later returned through a fake job interview. This account has not been independently verified for this page. Mike also criticizes Google, which he says profits from advertising while limiting the ad blockers available in Chrome and allowing malicious ads to remain. He asks Google and other ad platforms to address the problem or allow stronger ad blockers. Until then, he recommends blocking ads yourself. Blocking does not catch every malicious ad or website, so download software only from sources you have checked.",
+      "practice": {
+        "household": [
+          "Choose a DNS filtering option. NextDNS can be set up on a phone, computer or home network. Pi-hole is an option for a home network if you can run it on a separate device, such as a small computer. Mike also mentions configuring Cloudflare WARP for ad blocking; check Cloudflare’s documentation for how your setup supports this.",
+          "Turn on ad and tracker blocking in the service you choose. In NextDNS, open the Privacy tab and add an ad-blocking list; the default configuration does not block ads on its own. Follow the service’s instructions to connect your router or devices.",
+          "Consider a browser with built-in ad blocking. Mike names Island as one example and notes that there are other options. Confirm that the ad blocker is switched on.",
+          "Browse a few sites you use regularly and check the filtering logs. If a website or app stops working, allow only the domain it needs rather than turning off all filtering.",
+          "When downloading software, type the publisher’s address or use a bookmark instead of clicking a sponsored search result. Verify unexpected job offers or interview requests through a separate channel."
+        ],
+        "smallBusiness": [
+          "Apply ad blocking at the DNS or network layer so it covers staff devices and different browsers. Use NextDNS or Pi-hole, or check whether your enterprise firewall has a built-in category for advertising and ad blocking.",
+          "Include laptops and phones used outside the office. Configure DNS on those devices or through your managed network client, and check whether VPNs or browser DNS settings bypass the filtering.",
+          "Pilot the policy with a small group, review blocked requests, and add narrow exceptions for business tools that break. Then extend the policy to the rest of the organisation.",
+          "Evaluate a managed browser with built-in ad blocking, such as Island, which Mike gives as an example. Test compatibility with your business applications before switching users.",
+          "Provide approved ways to install developer tools and other software. Remind staff not to install downloads from sponsored search results, and give them a clear way to report a suspicious download or recruitment message."
+        ]
+      },
+      "links": [
+        {
+          "title": "NextDNS setup",
+          "url": "https://my.nextdns.io/start",
+          "vendor": "NextDNS"
+        },
+        {
+          "title": "NextDNS: default configuration does not filter",
+          "url": "https://help.nextdns.io/t/m1hmvag/will-nextdns-filter-content",
+          "vendor": "NextDNS"
+        },
+        {
+          "title": "Pi-hole network-wide ad blocking",
+          "url": "https://pi-hole.net",
+          "vendor": "Pi-hole"
+        },
+        {
+          "title": "Pi-hole installation",
+          "url": "https://docs.pi-hole.net/main/basic-install/",
+          "vendor": "Pi-hole"
+        },
+        {
+          "title": "Cloudflare DNS policies",
+          "url": "https://developers.cloudflare.com/cloudflare-one/traffic-controls/dns-policies/",
+          "vendor": "Cloudflare"
+        },
+        {
+          "title": "Island Enterprise Browser",
+          "url": "https://www.island.io/product",
+          "vendor": "Island"
+        }
+      ],
+      "prompt": "I want to block web ads to reduce the risk of malvertising. Ask me whether this is for a household or a business, my devices, router and browsers, any VPN I use, and any DNS filtering or firewall I already have. Compare NextDNS, Pi-hole, Cloudflare’s options and, for a business, an enterprise firewall’s ad-blocking category, using official documentation. Also mention browsers with built-in ad blocking, such as Island. Give setup steps for one recommended option, explain how to test it and how to fix a website that breaks, and note what ad blocking will not stop. Do not invent prices.",
+      "difficulty": "Easy to moderate",
+      "timeEstimate": "20–45 minutes for a hosted DNS service; longer for Pi-hole or a business rollout"
     }
   ]
 }
