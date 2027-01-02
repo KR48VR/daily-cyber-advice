@@ -1,8 +1,244 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-30",
-  "note": "Curated log of publicly reported 2026 Singapore incidents that could be checked against at least two sources. It is not a complete census. Figures are taken from the organisation, a regulator, CNA or The Straits Times. Where a number was not published, the scale says so.",
+  "lastUpdated": "2027-01-02",
+  "note": "Curated log of publicly reported Singapore incidents from 2026 onward that could be checked against at least two sources. It is not a complete census. Figures are taken from the organisation, a regulator, CNA or The Straits Times. Where a number was not published, the scale says so.",
   "incidents": [
+    {
+      "id": "sg-2027-scc",
+      "organisation": "Singapore Counselling Centre",
+      "whatHappened": "An unauthorised party accessed Mindlistic, a third-party platform the centre uses for client registration and appointment booking, on 28 December 2026 and copied client data. For most affected clients the data was limited to email addresses or email addresses and their employer programme; for some, counselling records were copied. The centre said its core IT system was not affected. It received a US$50,000 ransom demand and did not pay.",
+      "dateDisclosed": "2027-01-01",
+      "dateDetected": "2026-12-29",
+      "scale": "About 8,700 clients, as reported by The Straits Times. The centre said the information copied was limited to email addresses for 7,062 clients; for 877 clients it also included other personal details, and for another 780 it included registration forms, counselling session records, or both.",
+      "dataTypes": [
+        "Email addresses",
+        "Employer programme",
+        "Names",
+        "Phone numbers",
+        "Dates of birth",
+        "Appointment and receipt records",
+        "Registration forms and counselling records",
+        "Passwords"
+      ],
+      "status": "Access cut off and access keys disabled on 29 December; copied passwords reset. Mindlistic reported the incident to the PDPC and police on 30 December, the centre said. The data was offered for sale on a dark web forum.",
+      "sources": [
+        {
+          "title": "Singapore Counselling Centre statement",
+          "url": "https://scc.sg/e/statement-on-mindlistic-security-incident/"
+        },
+        {
+          "title": "CNA, 1 Jan 2027",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-counselling-centre-data-breach-mindlistic-incident-ransom-6745726"
+        },
+        {
+          "title": "The Straits Times, 1 Jan 2027",
+          "url": "https://www.straitstimes.com/singapore/data-stolen-sold-on-dark-web-spore-counselling-centre-hit-by-cyberbreach-ransom-demand"
+        },
+        {
+          "title": "Lianhe Zaobao, 1 Jan 2027",
+          "url": "https://www.zaobao.com.sg/en/news/singapore/clients-personal-data-leaked-cyber-breaches-singapore-counselling-centre-and-confinement-nanny"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-pick",
+      "organisation": "Pick! Network",
+      "whatHappened": "Pick! Network, a wholly owned subsidiary of IMDA, said its system operation vendor detected unauthorised access to its integration system on 28 December 2026. Preliminary investigations indicated that parcel transaction records and driver records containing mobile numbers and email addresses were accessed.",
+      "dateDisclosed": "2026-12-31",
+      "dateDetected": "2026-12-28",
+      "scale": "224 parcel transaction records and 50 driver records",
+      "dataTypes": [
+        "Mobile numbers",
+        "Email addresses"
+      ],
+      "status": "No payment details or other personal details were exposed, Pick! said. It informed the PDPC, was notifying affected partners and is investigating with IMDA.",
+      "sources": [
+        {
+          "title": "Pick! Network statement, 31 Dec 2026",
+          "url": "https://pick-imda-production.s3-ap-southeast-1.amazonaws.com/Media_Releases/pick-network-update-on-cybersecurity-incident.pdf"
+        },
+        {
+          "title": "The Straits Times, 31 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/pick-network-hit-by-cyberbreach"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-mhc",
+      "organisation": "MHC Medical Network",
+      "whatHappened": "MHC Medical Network, a healthcare claims administrator used by Income Insurance and MSIG Singapore, identified unauthorised access to some administrative applications used to manage members’ healthcare benefits on 24 December 2026. Income and MSIG informed the public on 31 December. Income said there was no indication that its own systems were compromised.",
+      "dateDisclosed": "2026-12-31",
+      "dateDetected": "2026-12-24",
+      "scale": "Number of affected members not disclosed",
+      "dataTypes": [
+        "Names",
+        "NRIC, FIN or other identification numbers",
+        "Dates of birth",
+        "Email addresses",
+        "Phone numbers",
+        "Bank account numbers",
+        "Policy information",
+        "Claims details, including diagnoses"
+      ],
+      "status": "Contained on 24 December, MHC said. Investigations ongoing. MHC and MSIG notified the PDPC and relevant authorities. The insurers said they were contacting potentially affected members; healthcare services continued as normal.",
+      "sources": [
+        {
+          "title": "Income Insurance advisory",
+          "url": "https://www.income.com.sg/about-us/corporate-information/advisory/mhc-medical-network-cyber-incident"
+        },
+        {
+          "title": "MSIG Singapore notice, 31 Dec 2026",
+          "url": "https://www.msig.com.sg/corporate-news/notice-cyber-incident-involving-healthcare-claims-service-provider"
+        },
+        {
+          "title": "The Straits Times, 31 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/income-insurance-says-external-vendor-hit-by-cyberbreach-but-no-indication-own-systems-compromised"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-plaud",
+      "organisation": "Plaud",
+      "whatHappened": "Plaud, an AI note-taking company with its Asia-Pacific headquarters in Singapore, discovered potential unauthorised activity on 15 December 2026 in a limited part of its AWS cloud storage. On 31 December it confirmed that recordings, transcriptions and AI summaries belonging to some customers had been accessed.",
+      "dateDisclosed": "2026-12-31",
+      "dateDetected": "2026-12-15",
+      "scale": "A subset of customers; number not disclosed",
+      "dataTypes": [
+        "Voice recordings",
+        "Transcriptions",
+        "AI summaries"
+      ],
+      "status": "Access stopped and law enforcement notified, Plaud said. It was emailing affected customers in stages and reported no evidence of misuse. Plaud said its devices remained secure.",
+      "sources": [
+        {
+          "title": "Plaud security notice",
+          "url": "https://security.plaud.ai/notice"
+        },
+        {
+          "title": "CNA, 31 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-toku",
+      "organisation": "Toku",
+      "whatHappened": "Toku, a Catalist-listed customer experience technology company, told the stock exchange on 31 December 2026 that intruders had accessed a cloud account and servers running an older version of its contact centre platform from 30 December, and copied personal data and system credentials.",
+      "dateDisclosed": "2026-12-31",
+      "dateDetected": null,
+      "scale": "Two business customers known to be affected; number of individuals not disclosed",
+      "dataTypes": [
+        "Personal data",
+        "System credentials"
+      ],
+      "status": "Several affected servers taken offline and exposed credentials being replaced. Investigating with its cloud provider; full extent and financial impact not yet established.",
+      "sources": [
+        {
+          "title": "The Business Times, 1 Jan 2027",
+          "url": "https://www.businesstimes.com.sg/companies-markets/hackers-copy-personal-data-system-credentials-toku-cyberbreach"
+        },
+        {
+          "title": "8world, 1 Jan 2027",
+          "url": "https://www.8world.com/singapore/toku-cybersecurity-incident-3387226"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-cordlife",
+      "organisation": "Cordlife Group",
+      "whatHappened": "Cordlife Group told the Singapore Exchange on 31 December 2026 that one of its business applications had been accessed without authorisation. The Straits Times reported that a person on a dark web forum was offering data said to be from Cordlife for sale; that seller’s claims were separate from Cordlife’s statement.",
+      "dateDisclosed": "2026-12-31",
+      "dateDetected": null,
+      "scale": "Number of affected individuals not disclosed",
+      "dataTypes": [
+        "Not disclosed by Cordlife"
+      ],
+      "status": "Cordlife shut down and isolated the affected application, informed regulators and engaged cybersecurity specialists. Containment and investigation ongoing.",
+      "sources": [
+        {
+          "title": "The Straits Times, 31 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/cordlife-hit-by-cyberbreach-data-offered-for-sale-online-by-same-person-behind-action-for-aids"
+        },
+        {
+          "title": "AsiaOne, 31 Dec 2026",
+          "url": "https://www.asiaone.com/singapore/cordlife-it-security-incident"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-spf",
+      "organisation": "Singapore Police Force",
+      "whatHappened": "The Singapore Police Force said unauthorised parties accessed personal information through two police eServices, EDDIES and SONAR. A misconfiguration by the system vendor allowed the access. Police detected an unusually high volume of requests on 26 December 2026.",
+      "dateDisclosed": "2026-12-30",
+      "dateDetected": "2026-12-26",
+      "scale": "More than 200 individuals",
+      "dataTypes": [
+        "Names",
+        "NRIC/FIN numbers",
+        "Dates of birth",
+        "Driving licence and driving-related records",
+        "Email addresses",
+        "Company addresses"
+      ],
+      "status": "Vulnerability remediated; no other police eServices affected. Police were contacting affected individuals directly by email and SMS.",
+      "sources": [
+        {
+          "title": "Singapore Police Force news release, 30 Dec 2026",
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261230_police_update_on_cybersecurity_incident_involving_two_police_eservices"
+        },
+        {
+          "title": "CNA, 30 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-ntuchealth",
+      "organisation": "NTUC Health",
+      "whatHappened": "NTUC Health said it was investigating unauthorised access to the Visitor Management System at its six nursing homes, including day rehab centres and a senior care centre located within them. It became aware of the incident on 18 December 2026. The system is separate from its care systems and stores no clinical, medical or financial records.",
+      "dateDisclosed": "2026-12-30",
+      "dateDetected": "2026-12-18",
+      "scale": "About 4,000 profiles of clients, visitors and staff potentially exposed",
+      "dataTypes": [
+        "Names",
+        "NRIC numbers",
+        "Phone numbers",
+        "Dates of birth"
+      ],
+      "status": "Forensic investigations ongoing with external specialists. MOH, CSA and the PDPC notified. NTUC Health said it would contact affected individuals over the coming weeks.",
+      "sources": [
+        {
+          "title": "NTUC Health media statement",
+          "url": "https://assets.ntuchealth.sg/nh/NTUC-Health-Cybersecurity-Incident-Media-Statement_v2.pdf"
+        },
+        {
+          "title": "CNA, 30 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681"
+        }
+      ]
+    },
+    {
+      "id": "sg-2026-thomson",
+      "organisation": "Thomson Medical",
+      "whatHappened": "Thomson Medical said on 30 December 2026 that it had been alerted the previous day to unauthorised access to its IT systems. It did not say what data, if any, had been compromised.",
+      "dateDisclosed": "2026-12-30",
+      "dateDetected": "2026-12-29",
+      "scale": "Number of affected individuals not disclosed",
+      "dataTypes": [
+        "Not disclosed"
+      ],
+      "status": "Investigation under way. Thomson Medical said hospital operations and patient care were unaffected and that authorities had been informed. On 31 December the PDPC said it was seeking more information, and CSA said it was advising on mitigation.",
+      "sources": [
+        {
+          "title": "CNA, 31 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/thomson-medical-cybersecurity-incident-it-systems-6744071"
+        },
+        {
+          "title": "The Straits Times, 30 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/thomson-medical-latest-to-suffer-cyberbreach-says-investigations-under-way"
+        }
+      ]
+    },
     {
       "id": "sg-2026-pools",
       "organisation": "Singapore Pools",
@@ -18,7 +254,7 @@
         "Nationalities",
         "About 500 supporting documents"
       ],
-      "status": "Threat contained at 11.45pm on 26 December, Singapore Pools said. Betting accounts, passwords and balances were reported unaffected. Investigations ongoing.",
+      "status": "Threat contained at 11.45pm on 26 December, Singapore Pools said. Betting accounts, passwords and balances were reported unaffected. Investigations ongoing. On 31 December 2026, Singapore Pools said it had begun notifying affected individuals by email and would use SMS for those without a registered email address; on 29 December it had said it would not notify customers by phone or SMS. It said its SMS messages would contain no clickable links.",
       "sources": [
         {
           "title": "Singapore Pools statement",
@@ -122,7 +358,7 @@
     {
       "id": "sg-2026-maybank",
       "organisation": "Maybank Singapore",
-      "whatHappened": "Maybank Singapore said a cybersecurity incident affected its Maybank2u SG web banking platform. It detected unusual activity on 24 December 2026 and restricted web banking access from 25 December. Mobile banking, cards and ATMs remained available.",
+      "whatHappened": "Maybank Singapore said a cybersecurity incident affected its Maybank2u SG web banking platform. It detected unusual activity on 24 December 2026 and restricted web banking access from 25 December. Mobile banking, cards and ATMs remained available. On 30 December 2026, MAS and CSA said weaknesses in the authentication process and in second-factor authentication allowed the attacker to initiate unauthorised transfers.",
       "dateDisclosed": "2026-12-27",
       "dateDetected": "2026-12-24",
       "scale": "About 1,160 customers affected by unauthorised activities; 138 customers had unauthorised fund transfers totalling S$227,000",
@@ -130,7 +366,7 @@
         "Account activity",
         "Unauthorised fund transfers"
       ],
-      "status": "Bank said it would reimburse unauthorised transfers from this incident. Investigations ongoing with MAS, CSA and the police. Web banking remained restricted in the 27 December notice.",
+      "status": "MAS and CSA said on 30 December that Maybank had addressed the weaknesses and was testing its systems before resuming consumer internet banking. Maybank said those weaknesses had been addressed and external specialists had independently validated the remedies. The Straits Times reported on 31 December that Maybank had reimbursed customers whose funds were transferred without authorisation.",
       "sources": [
         {
           "title": "Maybank Singapore notice, 27 Dec 2026",
@@ -143,13 +379,21 @@
         {
           "title": "The Straits Times, 27 Dec 2026",
           "url": "https://www.straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000"
+        },
+        {
+          "title": "CNA update, 30 Dec 2026",
+          "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+        },
+        {
+          "title": "The Straits Times update, 31 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/maybank-has-reimbursed-customers-whose-funds-were-transferred-without-authorisation-in-cyberattack"
         }
       ]
     },
     {
       "id": "sg-2026-nhg",
       "organisation": "NHG Health",
-      "whatHappened": "NHG Health and Synapxe said NHG Health’s customer relationship management system was accessed without authorisation on three occasions in August and September 2026. The incident was detected on 22 December. A 30 December update said about 246,000 of those affected also had Healthier SG information accessed. Medical records were held in separate systems and were not accessed, the organisations said.",
+      "whatHappened": "NHG Health and Synapxe said NHG Health’s customer relationship management system was accessed without authorisation on three occasions in August and September 2026. The incident was detected on 22 December. A 30 December update said about 246,000 of those affected also had Healthier SG information accessed. Medical records were held in separate systems and were not accessed, the organisations said. NHG Health also said on 30 December that further investigations traced the access to overseas IP addresses that misused a legitimate session key associated with a vendor service.",
       "dateDisclosed": "2026-12-24",
       "dateDetected": "2026-12-22",
       "scale": "About 1.1 million people; about 246,000 of them also had Healthier SG information accessed",
@@ -182,6 +426,10 @@
         {
           "title": "The Straits Times, 24 Dec 2026",
           "url": "https://www.straitstimes.com/singapore/personal-info-of-1-1m-people-accessed-in-cyberbreach-of-nhg-healths-customer-management-system"
+        },
+        {
+          "title": "The Straits Times update, 30 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/health/about-246000-individuals-had-healthier-sg-info-leaked-from-nhg-healths-system"
         }
       ]
     },
