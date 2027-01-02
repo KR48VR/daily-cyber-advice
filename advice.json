@@ -16,8 +16,8 @@
       "quote": "I'm going to post daily cybersecurity advice. One post a day - something you can do to strengthen your posture. This is in response to the number of calls for help I've gotten over this last week. They're in no particular order of importance but provide value in some way. 1/2"
     },
     "overview": "Mike (@mlosap, display name mlo) posts one short cybersecurity action a day. This site records only those advice posts, quotes his words, and adds implementation notes: why the tip matters, how a household or a small IT team can apply it, official vendor documentation, and a prompt you can send to an AI assistant when that helps. His replies and other posts are left out. Mike has said his posts auto-delete after 90 days, so this page keeps a durable copy of the advice itself.",
-    "lastChecked": "2027-01-01",
-    "lastCheckedNote": "Checked @mlosap on 1 Jan 2027. Days 1 to 3 are recorded; Day 3, on blocking web ads, is the latest advice post.",
+    "lastChecked": "2027-01-02",
+    "lastCheckedNote": "Checked @mlosap on 2 Jan 2027. Days 1 to 4 are recorded; Day 4, on host-based firewalls, is the latest advice post.",
     "disclaimer": "This is an independent, unofficial companion. It is not affiliated with Mike, mlo, @mlosap, Palantir, or any DNS vendor named in the advice. Quotes are limited to his short advice posts."
   },
   "days": [
@@ -302,6 +302,92 @@
       "prompt": "I want to block web ads to reduce the risk of malvertising. Ask me whether this is for a household or a business, my devices, router and browsers, any VPN I use, and any DNS filtering or firewall I already have. Compare NextDNS, Pi-hole, Cloudflare’s options and, for a business, an enterprise firewall’s ad-blocking category, using official documentation. Also mention browsers with built-in ad blocking, such as Island. Give setup steps for one recommended option, explain how to test it and how to fix a website that breaks, and note what ad blocking will not stop. Do not invent prices.",
       "difficulty": "Easy to moderate",
       "timeEstimate": "20–45 minutes for a hosted DNS service; longer for Pi-hole or a business rollout"
+    },
+    {
+      "day": 4,
+      "date": {
+        "utc": "2027-01-01T19:07:34Z",
+        "sgt": "2027-01-02T03:07:34+08:00",
+        "labelSgt": "2 Jan 2027, 03:07 SGT",
+        "labelUtc": "1 Jan 2027, 19:07 UTC"
+      },
+      "postUrl": "https://x.com/mlosap/status/2139076080744976806",
+      "quote": {
+        "text": "Your laptop is not a server - stop letting it act like one.",
+        "attribution": "Excerpt from mlo (@mlosap), part 1/2",
+        "url": "https://x.com/mlosap/status/2139076080744976806"
+      },
+      "additionalPosts": [
+        {
+          "title": "Mike's Day 4 post, part 2/2",
+          "url": "https://x.com/mlosap/status/2139076083353899203"
+        }
+      ],
+      "summary": "Turn on the firewall on every computer and block incoming connections that you do not need.",
+      "whyItMatters": "Mike recommends turning on a host-based firewall, which runs on the computer itself, on every machine that can run one. He says personal computers used for banking, finances and email have no need to accept remote login, screen sharing or file sharing connections, for example on public Wi-Fi. In his view, firewalls also limit what happens after one device on the same network is compromised: if other computers refuse unnecessary connections, it is harder for an attacker to move from one machine to another. As an example, Mike describes the 2022 LastPass incident. According to his account, attackers compromised a senior engineer's home computer through a vulnerable media server application, installed a keylogger, and later obtained access to backup keys for customer vaults; this account has not been independently verified for this page. Mike also points out that the built-in macOS firewall decides whether an application may accept incoming connections, without distinguishing between networks or ports, and may therefore not be enough for a managed organisation.",
+      "practice": {
+        "household": [
+          "On a personal Mac, Mike recommends blocking all incoming connections. In System Settings > Network > Firewall, turn the firewall on, then open Options. Turn on “Block all incoming connections” and “Enable stealth mode”, which makes the Mac ignore some probing requests, and turn off the options that automatically allow built-in software and downloaded signed software.",
+          "On the same Mac, open System Settings > General > Sharing and turn off every sharing service you do not actively use, especially Remote Login (SSH), Screen Sharing, File Sharing and Remote Management.",
+          "On Windows 11, open Settings > Privacy & security > Windows Security > Firewall & network protection. Check that Microsoft Defender Firewall is on for Domain, Private and Public networks. Under Public network, select “Blocks all incoming connections, including those in the list of allowed apps”.",
+          "Keep Wi-Fi networks outside your home set as Public. In Windows, go to Settings > Network & internet > Wi-Fi, open the connected network, and check Network profile type. Also check Settings > System > Remote Desktop and turn Remote Desktop off unless you need it.",
+          "If you run development tools, configure them to listen only on 127.0.0.1, which limits them to your own computer, rather than 0.0.0.0, which listens on every network interface. Be careful before allowing an application through the firewall: Mike notes that allowing a general tool such as Python or Node on a Mac also allows the scripts that run under it.",
+          "Check that the things you rely on, such as printing or file sharing at home, still work. If blocking affects something you need, turn on only the specific service you require instead of turning the firewall off. For Mac rules that change automatically between networks, Mike mentions Little Snitch as one option."
+        ],
+        "smallBusiness": [
+          "Make blocking incoming connections by default a requirement for every managed laptop and desktop, including those used outside the office. Keep firewalls on even for devices that stay on the internal network, so a compromised device has fewer ways to reach others.",
+          "Inventory the incoming connections your organisation actually needs, such as management agents, remote support and internal services. Restrict each allowed connection by port, source IP address or subnet, direction and network location.",
+          "Add explicit rules blocking inbound remote-access and file-sharing services, such as SSH, SMB, Remote Desktop and VNC, and development server ports, on endpoints that should never provide these services. Allow management connections only from the management subnets.",
+          "For Macs, Mike argues that a device-management setting that simply turns on Apple’s built-in firewall does not provide enough control. He recommends using the firewall included in endpoint detection and response software, naming CrowdStrike Falcon Firewall Management and SentinelOne Firewall Control as examples.",
+          "For Windows, deploy firewall rules centrally through Microsoft Intune or Group Policy, and turn off merging of local rules so that users and installers cannot add their own exceptions alongside the central policy. Mike recommends this for managed Windows devices.",
+          "Pilot the stricter policy with a small group before expanding it, and confirm that remote support and device management still work. Review unexpected listening services and exceptions regularly, and keep work credentials off unmanaged personal computers."
+        ]
+      },
+      "links": [
+        {
+          "title": "Change Firewall settings on Mac",
+          "url": "https://support.apple.com/guide/mac-help/change-firewall-settings-on-mac-mh11783/mac",
+          "vendor": "Apple"
+        },
+        {
+          "title": "Block connections to your Mac with a firewall",
+          "url": "https://support.apple.com/guide/mac-help/block-connections-to-your-mac-with-a-firewall-mh34041/mac",
+          "vendor": "Apple"
+        },
+        {
+          "title": "Use stealth mode to keep your Mac more secure",
+          "url": "https://support.apple.com/guide/mac-help/use-stealth-mode-to-keep-your-mac-more-secure-mh17133/mac",
+          "vendor": "Apple"
+        },
+        {
+          "title": "Firewall and network protection in the Windows Security app",
+          "url": "https://support.microsoft.com/en-us/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app",
+          "vendor": "Microsoft"
+        },
+        {
+          "title": "Windows Firewall",
+          "url": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/windows-firewall/",
+          "vendor": "Microsoft"
+        },
+        {
+          "title": "Windows Firewall Rules",
+          "url": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/windows-firewall/rules",
+          "vendor": "Microsoft"
+        },
+        {
+          "title": "Microsoft Intune firewall policy",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/firewall",
+          "vendor": "Microsoft Intune"
+        },
+        {
+          "title": "Firewall CSP",
+          "url": "https://learn.microsoft.com/en-us/windows/client-management/mdm/firewall-csp",
+          "vendor": "Microsoft"
+        }
+      ],
+      "prompt": "I want to turn on and configure a host-based firewall to block unnecessary incoming connections. Ask me whether this is for a personal computer or a business, which computers I have and their macOS or Windows versions, which sharing, printing, remote access and development tools I use, and, for a business, which device management and endpoint security tools manage them. Using official Apple and Microsoft documentation, give me step-by-step settings for each system. Start by blocking incoming connections by default, recommend narrow exceptions only for what I need, and explain how to test the setup and fix anything that stops working without turning the firewall off. For a business, include central policy and preventing users from adding their own rules. Do not invent prices.",
+      "difficulty": "Easy to moderate",
+      "timeEstimate": "10–20 minutes for a personal computer; longer for a centrally managed business rollout"
     }
   ]
 }
