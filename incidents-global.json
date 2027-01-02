@@ -1,15 +1,198 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2027-01-02",
   "note": "Curated selection of significant incidents, not a complete count. Included where reporting described about 1 million or more records, critical infrastructure, a state-linked operation, or a very large financial loss. For the wider public record, use the trackers on this page.",
   "incidents": [
+    {
+      "id": "g-2027-lithuania",
+      "organisation": "Lithuanian Electronic Government Gateway",
+      "whatHappened": "Lithuania’s State Digital Solutions Agency said on 1 January 2027 that attackers had broken into the Lithuanian Geological Survey’s network and from there reached the Electronic Government Gateway on 31 December 2026. The prime minister called a meeting of the National Security Commission.",
+      "dateDisclosed": "2027-01-01",
+      "dateDetected": "2026-12-31",
+      "scale": "2.9 million platform users",
+      "dataTypes": [
+        "Names",
+        "Dates of birth",
+        "Personal identification codes",
+        "Company names and codes"
+      ],
+      "status": "The breach had been blocked and software updates were under way, the authorities said.",
+      "whySignificant": "A national government services platform; data on 2.9 million users.",
+      "sources": [
+        {
+          "title": "LRT, 1 Jan 2027",
+          "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3162109/per-30-min-ataka-pavoge-2-9-mln-naudotoju-duomenu-paaiskino-ko-nedaryti-gyventojams"
+        },
+        {
+          "title": "Cybernews, 1 Jan 2027",
+          "url": "https://cybernews.com/security/lithuania-e-government-hack-security-meeting/"
+        },
+        {
+          "title": "Brussels Morning, 2 Jan 2027",
+          "url": "https://brusselsmorning.com/2-9m-user-e-gov-hack-hits-lithuania-eu-2027/108075/"
+        }
+      ]
+    },
+    {
+      "id": "g-2027-a2a",
+      "organisation": "A2A",
+      "whatHappened": "Italian energy and utility company A2A said on 1 January 2027 that a cyberattack detected on 24 December 2026 had compromised personal data of some A2A Energia customers. A2A said the attackers used artificial intelligence. The attack affected servers supporting its website, customer portal and MyA2A app.",
+      "dateDisclosed": "2027-01-01",
+      "dateDetected": "2026-12-24",
+      "scale": "Some A2A Energia customers; total number not disclosed",
+      "dataTypes": [
+        "Names",
+        "Tax identification numbers",
+        "Contact details"
+      ],
+      "status": "Website, customer portal and mobile app taken offline as a precaution; restoration expected in the coming days. Authorities notified, affected customers being contacted and investigation continuing.",
+      "whySignificant": "A major electricity and gas utility, a critical infrastructure provider.",
+      "sources": [
+        {
+          "title": "The Straits Times (Reuters), 1 Jan 2027",
+          "url": "https://www.straitstimes.com/world/europe/italian-utility-company-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack"
+        },
+        {
+          "title": "ADNKRONOS, 1 Jan 2027",
+          "url": "https://jen.jiji.com/partners/adnkronos/20270101KRONOS-202701121921257919_eng/"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-france-titres",
+      "organisation": "France Titres",
+      "whatHappened": "France’s Interior Ministry said on 31 December 2026 that France Titres, the national agency for identity cards, passports and driving licences, had learned of a security incident on 30 December. Personal data from its online services appeared to have been compromised.",
+      "dateDisclosed": "2026-12-31",
+      "dateDetected": "2026-12-30",
+      "scale": "Number of affected people not stated by the ministry",
+      "dataTypes": [
+        "Personal data from France Titres online services"
+      ],
+      "status": "All online services suspended as a precaution. Technical investigation ongoing; ANSSI alerted. The ministry said the CNIL and affected users would be informed.",
+      "whySignificant": "The national service for identity cards, passports and driving licences was taken offline.",
+      "sources": [
+        {
+          "title": "French Interior Ministry statement, 31 Dec 2026",
+          "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/france-titres-suspension-temporaire-du-site-des-services-en-ligne-a-suite-dun-incident-de-securite"
+        },
+        {
+          "title": "The Local, 31 Dec 2026",
+          "url": "https://www.thelocal.fr/20261231/france-id-card-website-offline-after-data-breach-ministry"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-hkah",
+      "organisation": "Hong Kong Adventist Hospital",
+      "whatHappened": "Hong Kong Adventist Hospital announced on 31 December 2026 that an incident detected on 18 November, initially reported as potentially affecting 1,244 individuals, had affected patient records at both its Stubbs Road and Tsuen Wan branches.",
+      "dateDisclosed": "2026-12-31",
+      "dateDetected": "2026-11-18",
+      "scale": "About 1.61 million individuals: around 646,000 at Stubbs Road and 965,000 at Tsuen Wan",
+      "dataTypes": [
+        "Names",
+        "Dates of birth",
+        "Hong Kong identity card numbers",
+        "Passport numbers",
+        "Clinical records, medical reports and imaging reports",
+        "Last four digits of credit card details"
+      ],
+      "status": "Hong Kong’s Health Bureau suspended connections between healthcare institutions under the hospital and the eHealth system as a precaution, and required the hospital to isolate affected systems.",
+      "whySignificant": "About 1.61 million people’s hospital records; a precautionary disconnection from the public eHealth system.",
+      "sources": [
+        {
+          "title": "Hong Kong Government news, 31 Dec 2026",
+          "url": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_221048_131.html"
+        },
+        {
+          "title": "The Standard, 31 Dec 2026",
+          "url": "https://www.thestandard.com.hk/news/article/352816/HK-Adventist-Hospital-data-breach-expands-to-161m-across-two-branches"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-baylor",
+      "organisation": "Baylor Scott & White Health",
+      "whatHappened": "Baylor Scott & White Health reported a data breach to the Texas Attorney General, whose website listed it on 30 December 2026. The health system said an unauthorised party obtained information sometime between 7 and 11 November 2026. It said its electronic health record system was not affected.",
+      "dateDisclosed": "2026-12-30",
+      "dateDetected": "2026-11-11",
+      "scale": "More than 7.9 million Texas residents",
+      "dataTypes": [
+        "Names",
+        "Demographic information",
+        "Social Security numbers"
+      ],
+      "status": "Contained, with federal law enforcement contacted and an outside forensic firm investigating. Affected individuals were being mailed letters and offered credit monitoring where Social Security numbers may have been exposed.",
+      "whySignificant": "More than 7.9 million people, including Social Security numbers.",
+      "sources": [
+        {
+          "title": "CBS Texas, 30 Dec 2026",
+          "url": "https://www.cbsnews.com/texas/news/baylor-scott-white-data-breach-12-30-2026/"
+        },
+        {
+          "title": "Texas Public Radio, 31 Dec 2026",
+          "url": "https://www.tpr.org/news/2026-12-31/baylor-scott-and-white-health-data-breach-affects-almost-8-million-texans"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-vail",
+      "organisation": "Vail Resorts",
+      "whatHappened": "Have I Been Pwned added a verified Vail Resorts breach on 30 December 2026, using data that the Inception extortion group published on 6 December. Vail Resorts had told staff that an unauthorised party accessed a limited part of its systems. The types of data in the published set varied by individual.",
+      "dateDisclosed": "2026-12-30",
+      "dateDetected": null,
+      "scale": "8,945,406 unique email addresses in the data analysed by Have I Been Pwned",
+      "dataTypes": [
+        "Email addresses",
+        "Names",
+        "Contact details",
+        "Dates of birth",
+        "Epic Pass purchases",
+        "Partial credit card data",
+        "Employee job titles and pay rates"
+      ],
+      "status": "Vail Resorts said the breach did not affect critical systems or disrupt mountain or business operations.",
+      "whySignificant": "About 8.9 million unique email addresses; the scale was reported on 30 December, after the earlier leak.",
+      "sources": [
+        {
+          "title": "Have I Been Pwned, Vail Resorts",
+          "url": "https://haveibeenpwned.com/Breach/Vail"
+        },
+        {
+          "title": "BleepingComputer, 31 Dec 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+        }
+      ]
+    },
+    {
+      "id": "g-2026-rsgroup",
+      "organisation": "RS Group",
+      "whatHappened": "UK industrial distributor RS Group told shareholders on 30 December 2026 that a cybersecurity incident had affected its operations in Europe, the Middle East, Africa and Asia Pacific.",
+      "dateDisclosed": "2026-12-30",
+      "dateDetected": null,
+      "scale": "One-off revenue impact for FY2027 unlikely to be greater than £100 million, RS Group said; no count of affected people used here",
+      "dataTypes": [
+        "No personal-data details cited here"
+      ],
+      "status": "Digital commerce websites restored; other services to return gradually over the coming weeks. Distribution centres remained operational. External specialists engaged.",
+      "whySignificant": "A potential financial impact of up to £100 million.",
+      "sources": [
+        {
+          "title": "RS Group RNS announcement, 30 Dec 2026 (Investegate)",
+          "url": "https://www.investegate.co.uk/announcement/rns/rs-group--rs1/statement-regarding-cyber-security-incident/9947372"
+        },
+        {
+          "title": "City AM, 30 Dec 2026",
+          "url": "https://www.cityam.com/ftse-250-distributor-braces-for-up-to-100m-hit-from-cybersecurity-incident/"
+        }
+      ]
+    },
     {
       "id": "g-2026-woolworths",
       "organisation": "Woolworths Group",
       "whatHappened": "Woolworths told the ASX on 4 December 2026 that cyber criminals had accessed a customer database. A later update described a second incident from 8 December that closed eCommerce operations.",
       "dateDisclosed": "2026-12-04",
       "dateDetected": "2026-12-04",
-      "scale": "Database contained approximately 14 million Australian member and customer records; the number impacted was still being assessed",
+      "scale": "Database contained approximately 14 million Australian member and customer records; the number impacted was still being assessed. Woolworths said on 31 December 2026 that its sales between 8 and 30 December had been negatively affected by approximately A$1 billion",
       "dataTypes": [
         "Names",
         "Dates of birth",
@@ -18,7 +201,7 @@
         "Phone numbers",
         "Everyday Rewards card numbers"
       ],
-      "status": "Customer database contained, Woolworths said. Credit card information, bank details and passwords not affected. Stores continued trading; online services were later disrupted.",
+      "status": "Customer database contained, Woolworths said. Credit card information, bank details and passwords not affected. Stores continued trading; online services were later disrupted. On 31 December, Woolworths said it expected online shopping to be restored by the end of January 2027.",
       "whySignificant": "About 14 million records, and later disruption to a major retailer.",
       "sources": [
         {
@@ -32,6 +215,14 @@
         {
           "title": "Woolworths ASX update, 14 Dec 2026",
           "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf"
+        },
+        {
+          "title": "The Sydney Morning Herald, 31 Dec 2026",
+          "url": "https://www.smh.com.au/business/companies/woolworths-suffers-1b-sales-hit-as-online-shopping-stays-offline-20261231-p61phm.html"
+        },
+        {
+          "title": "BBC News, 31 Dec 2026",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o"
         }
       ]
     },
@@ -220,7 +411,7 @@
     {
       "id": "g-2026-nhg",
       "organisation": "NHG Health",
-      "whatHappened": "See the Singapore log. Included here because about 1.1 million people’s personal information was accessed.",
+      "whatHappened": "See the Singapore log. Included here because about 1.1 million people’s personal information was accessed. NHG Health also said on 30 December that further investigations traced the access to overseas IP addresses that misused a legitimate session key associated with a vendor service.",
       "dateDisclosed": "2026-12-24",
       "dateDetected": "2026-12-22",
       "scale": "About 1.1 million people",
@@ -241,6 +432,10 @@
         {
           "title": "CNA, 24 Dec 2026",
           "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
+        },
+        {
+          "title": "The Straits Times update, 30 Dec 2026",
+          "url": "https://www.straitstimes.com/singapore/health/about-246000-individuals-had-healthier-sg-info-leaked-from-nhg-healths-system"
         }
       ]
     },
